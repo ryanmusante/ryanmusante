@@ -1,5 +1,13 @@
-## Hi there 👋
-
+Beelink GTR9 Pro to test CachyOS deployments, compare settings after a
+reboot and diagnose boot failures from system logs
+- [ry-install](https://github.com/ryanmusante/ry-install) automates setup
+- [ry-verify](https://github.com/ryanmusante/ry-verify) checks for drift
+- [Log analysis](https://github.com/ryanmusante/gtr9-postboot-log-analysis)
+ turns boot logs into a report ith findings ad next steps
+- [Router audit](https://github.com/ryanmusante/rt-be92u-ssh-audit)
+ walks through local checks for the ASUS RT-BE92U
+- [Project index](https://ryanmusante.github.io/) for Apple TV, Linux games,
+ keyboards and comics
 <!--
 **ryanmusante/ryanmusante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
