@@ -50,7 +50,7 @@
     <text x="456" y="27">X:04 // LOCKSTEP-7.312.0</text>
     <text x="692" y="27">X:06 // STRIX-HALO-DIE</text>
     <text x="936" y="27">X:08 // RT-BE92U-MLO</text>
-    <text x="1152" y="27" text-anchor="end">REV 1.9.3</text>
+    <text x="1152" y="27" text-anchor="end">REV 1.9.4</text>
   </g>
   <line x1="44" y1="35" x2="1156" y2="35" stroke="#284152" stroke-width="1"/>
   <line x1="44" y1="35" x2="212" y2="35" stroke="#7fdfc8" stroke-width="2"/>
