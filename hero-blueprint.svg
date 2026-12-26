@@ -38,12 +38,12 @@
     </clipPath>
   </defs>
 
-  <!-- Outer Blueprint Plate & Atmospheric Lighting (WCAG 1.4.11 >= 3.0:1 across GitHub Light #ffffff, Dark #0d1117 & Dimmed #22272e) -->
+  <!-- Outer Blueprint Plate & Atmospheric Lighting (WCAG 1.4.11 >= 3.49:1 across GitHub Light #ffffff, Dark #0d1117 & Dimmed #22272e) -->
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#bg-plate)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#cad-grid)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#glow-die)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#glow-title)"/>
-  <rect x="1.5" y="1.5" width="1197" height="353" rx="11.5" fill="none" stroke="#4f7996" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="1197" height="353" rx="11.5" fill="none" stroke="#537e9c" stroke-width="1.5"/>
   <rect x="10" y="10" width="1180" height="336" rx="7" fill="none" stroke="#7fdfc8" stroke-opacity="0.18" stroke-width="1"/>
 
   <!-- Corner Registration Reticles & Top Datum Coordinate Bar (WCAG AAA >= 7.0:1) -->
@@ -54,13 +54,13 @@
     <text x="456" y="27">X:04 // LOCKSTEP-7.312.0</text>
     <text x="692" y="27">X:06 // STRIX-HALO-DIE</text>
     <text x="936" y="27">X:08 // RT-BE92U-MLO</text>
-    <text x="1152" y="27" text-anchor="end">REV 1.9.6</text>
+    <text x="1152" y="27" text-anchor="end">REV 1.9.7</text>
   </g>
   <line x1="44" y1="35" x2="1156" y2="35" stroke="#36576e" stroke-width="1"/>
   <line x1="44" y1="35" x2="212" y2="35" stroke="#7fdfc8" stroke-width="2"/>
 
   <!-- Left Column: Eyebrow Telemetry Pill, Unified Architectural Title (<tspan>) & 3 Domain Plates -->
-  <rect x="46" y="50" width="462" height="24" rx="5" fill="#132431" stroke="#4d7691" stroke-width="1"/>
+  <rect x="46" y="50" width="462" height="24" rx="5" fill="#132431" stroke="#537e9c" stroke-width="1"/>
   <circle cx="60" cy="62" r="3.5" fill="#7fdfc8"/>
   <circle cx="60" cy="62" r="6.5" fill="none" stroke="#7fdfc8" stroke-opacity="0.34" stroke-width="1"/>
   <text x="74" y="66" class="mono" font-size="10" font-weight="600" fill="#7fdfc8" letter-spacing="0.05em">SYSTEMS ARCHITECTURE · REPRODUCIBLE LINUX · PDF/UA-1</text>
@@ -75,10 +75,10 @@
 
   <!-- Domain Strip 01-02 -->
   <g transform="translate(46, 158)">
-    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#4c748f" stroke-width="1"/>
+    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#537e9c" stroke-width="1"/>
     <g clip-path="url(#strip-clip)">
       <rect width="3.5" height="44" rx="1.5" fill="#7fdfc8"/>
-      <rect x="13" y="11" width="46" height="22" rx="4" fill="#182e3d" stroke="#53819d" stroke-width="1"/>
+      <rect x="13" y="11" width="46" height="22" rx="4" fill="#182e3d" stroke="#5785a3" stroke-width="1"/>
       <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7fdfc8">01–02</text>
       <text x="71" y="20" class="sans" font-size="12.4" font-weight="700" fill="#f4f8fc">Workstation &amp; Reference Builds · Live ISO, KVM &amp; 7.312.0 Suite</text>
       <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">GTR9 Pro · Ryzen AI Max+ 395 · gfx1151 · 18 Files · 40 Gaming Levers</text>
@@ -87,10 +87,10 @@
 
   <!-- Domain Strip 03-04 -->
   <g transform="translate(46, 210)">
-    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#4c748f" stroke-width="1"/>
+    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#537e9c" stroke-width="1"/>
     <g clip-path="url(#strip-clip)">
       <rect width="3.5" height="44" rx="1.5" fill="#93d2fe"/>
-      <rect x="13" y="11" width="46" height="22" rx="4" fill="#182c3d" stroke="#5580a0" stroke-width="1"/>
+      <rect x="13" y="11" width="46" height="22" rx="4" fill="#182c3d" stroke="#5785a3" stroke-width="1"/>
       <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#93d2fe">03–04</text>
       <text x="71" y="20" class="sans" font-size="12.4" font-weight="700" fill="#f4f8fc">Networking &amp; Keyboards · ASUS RT-BE92U 6 GHz, WebHID &amp; Input</text>
       <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">20-Check SSH Audit · 18-Router v1.13 Report · Keychron &amp; Proton HID</text>
@@ -99,10 +99,10 @@
 
   <!-- Domain Strip 05-06 -->
   <g transform="translate(46, 262)">
-    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#4c748f" stroke-width="1"/>
+    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#537e9c" stroke-width="1"/>
     <g clip-path="url(#strip-clip)">
       <rect width="3.5" height="44" rx="1.5" fill="#f5bc71"/>
-      <rect x="13" y="11" width="46" height="22" rx="4" fill="#27241d" stroke="#8c7147" stroke-width="1"/>
+      <rect x="13" y="11" width="46" height="22" rx="4" fill="#27241d" stroke="#94784d" stroke-width="1"/>
       <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#ffd499">05–06</text>
       <text x="71" y="20" class="sans" font-size="12.4" font-weight="700" fill="#f4f8fc">Games, Devices &amp; Collecting · Apple TV 4K, Strategy &amp; Print Guides</text>
       <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">RetroArch v5.8 · Steam Link 1440p · Zero Hour v6.0.1 · Books &amp; Print</text>
@@ -113,7 +113,6 @@
   <line x1="622" y1="48" x2="622" y2="308" stroke="#36576e" stroke-width="1" stroke-dasharray="4 4"/>
 
   <!-- Right Column: Orthographic Strix Halo Multi-Chiplet SoC & 4-Node Ecosystem Schematic -->
-  <!-- Bilaterally Symmetric 33px BGA-to-Node Differential 45-Degree PCB Bus Traces -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M817 122H802l-18-18" stroke="#7fdfc8" stroke-width="1.65"/>
     <path d="M817 140H792l-24-24" stroke="#93d2fe" stroke-opacity="0.75" stroke-width="1.3"/>
@@ -134,7 +133,7 @@
       <path d="M152 22h7M152 40h7M152 58h7M152 74h7M152 90h7M152 108h7M152 126h7"/>
     </g>
     <rect width="152" height="148" rx="10" fill="url(#die-grad)" stroke="#7fdfc8" stroke-width="1.8"/>
-    <rect x="6" y="6" width="140" height="136" rx="6" fill="none" stroke="#4f7996" stroke-width="1"/>
+    <rect x="6" y="6" width="140" height="136" rx="6" fill="none" stroke="#537e9c" stroke-width="1"/>
     <polygon points="11,11 19,11 11,19" fill="#f5bc71"/>
     <rect x="14" y="14" width="58" height="28" rx="3" fill="#132534" stroke="#93d2fe" stroke-width="1.2"/>
     <text x="43" y="27" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD0</text>
@@ -158,14 +157,13 @@
     <text x="76" y="95" text-anchor="middle" class="mono" font-size="8.4" font-weight="700" fill="#f4f8fc">RADEON 8060S · gfx1151</text>
     <text x="76" y="104" text-anchor="middle" class="mono" font-size="7.2" fill="#7fdfc8">40 CU RDNA 3.5 · XDNA 2</text>
 
-    <rect x="14" y="114" width="124" height="20" rx="3" fill="#182734" stroke="#f5bc71" stroke-opacity="0.78" stroke-width="1.1"/>
+    <rect x="14" y="114" width="124" height="20" rx="3" fill="#182734" stroke="#f5bc71" stroke-opacity="0.82" stroke-width="1.1"/>
     <text x="76" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#ffd499">128 GB LPDDR5X UMA</text>
   </g>
 
   <!-- 4 Satellite Subsystem Nodes (Exact 140px = 140px Bilateral Symmetry: Left x=644..784, Right x=1016..1156) -->
-  <!-- Node TL: Provision & Verify -->
   <g transform="translate(644, 54)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
+    <rect width="140" height="62" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#7fdfc8"/>
     <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#7fdfc8">PROVISION &amp; AUDIT</text>
     <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">ry-install</text>
@@ -174,9 +172,8 @@
     <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">--check</text>
   </g>
 
-  <!-- Node BL: ISO & KVM Enclave -->
   <g transform="translate(644, 228)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
+    <rect width="140" height="62" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#93d2fe"/>
     <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#93d2fe">ISO &amp; KVM ENCLAVE</text>
     <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">Live ISO</text>
@@ -185,9 +182,8 @@
     <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">7.3.0</text>
   </g>
 
-  <!-- Node TR: RT-BE92U Network Core -->
   <g transform="translate(1016, 54)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
+    <rect width="140" height="62" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#7fdfc8"/>
     <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#7fdfc8">NETWORK CORE</text>
     <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">RT-BE92U SSH</text>
@@ -196,9 +192,8 @@
     <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">v1.13</text>
   </g>
 
-  <!-- Node BR: Logs & Technical Manuals -->
   <g transform="translate(1016, 228)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#8f744c" stroke-width="1.2"/>
+    <rect width="140" height="62" rx="6" fill="#132330" stroke="#94784d" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#f5bc71"/>
     <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#ffd499">LOGS &amp; MANUALS</text>
     <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">Log Builder</text>
