@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="bp-title bp-desc">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en-US" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="bp-title bp-desc">
   <title id="bp-title">Ryan Musante · Systems Engineering Architecture Blueprint</title>
-  <desc id="bp-desc">Systems engineering blueprint illustrating the Beelink GTR9 Pro Ryzen AI Max+ 395 and Radeon 8060S gfx1151 7.312.0 CachyOS suite, KVM enclaves, ASUS RT-BE92U 10GbE and Wi-Fi 7 MLO network core, Linux input tooling and 14 technical PDF manuals.</desc>
+  <desc id="bp-desc">Systems engineering blueprint illustrating the Beelink GTR9 Pro Ryzen AI Max+ 395 and Radeon 8060S gfx1151 7.312.0 CachyOS suite, KVM enclaves, ASUS RT-BE92U 10GbE and Wi-Fi 7 MLO network core, Linux input tooling, 14 standalone PDF guides (13 SHA-256 verified) and three workstation companion PDFs.</desc>
   <defs>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
     <linearGradient id="bg-plate" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b141c"/>
       <stop offset="52%" stop-color="#101e2a"/>
@@ -34,7 +38,7 @@
     </clipPath>
   </defs>
 
-  <!-- Outer Blueprint Plate & Atmospheric Lighting (WCAG 1.4.11 >= 3.0:1 against both GitHub Light #ffffff and GitHub Dark #0d1117) -->
+  <!-- Outer Blueprint Plate & Atmospheric Lighting (WCAG 1.4.11 >= 3.0:1 across GitHub Light #ffffff, Dark #0d1117 & Dimmed #22272e) -->
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#bg-plate)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#cad-grid)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#glow-die)"/>
@@ -44,28 +48,30 @@
 
   <!-- Corner Registration Reticles & Top Datum Coordinate Bar (WCAG AAA >= 7.0:1) -->
   <path d="M18 34V18h16M1166 18h16v16M1182 322v16h-16M34 338H18v-16" fill="none" stroke="#7fdfc8" stroke-width="1.8" stroke-linecap="square"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#95bad2" letter-spacing="0.08em">
+  <g class="mono" font-size="9.5" fill="#95bad2" letter-spacing="0.08em">
     <text x="46" y="27">X:00 // ARCH-SPEC</text>
     <text x="236" y="27">X:02 // GTR9-PRO-V2.2</text>
     <text x="456" y="27">X:04 // LOCKSTEP-7.312.0</text>
     <text x="692" y="27">X:06 // STRIX-HALO-DIE</text>
     <text x="936" y="27">X:08 // RT-BE92U-MLO</text>
-    <text x="1152" y="27" text-anchor="end">REV 1.9.5</text>
+    <text x="1152" y="27" text-anchor="end">REV 1.9.6</text>
   </g>
   <line x1="44" y1="35" x2="1156" y2="35" stroke="#36576e" stroke-width="1"/>
   <line x1="44" y1="35" x2="212" y2="35" stroke="#7fdfc8" stroke-width="2"/>
 
-  <!-- Left Column: Eyebrow Telemetry Pill, Architectural Title & 3 Domain Plates -->
+  <!-- Left Column: Eyebrow Telemetry Pill, Unified Architectural Title (<tspan>) & 3 Domain Plates -->
   <rect x="46" y="50" width="462" height="24" rx="5" fill="#132431" stroke="#4d7691" stroke-width="1"/>
   <circle cx="60" cy="62" r="3.5" fill="#7fdfc8"/>
   <circle cx="60" cy="62" r="6.5" fill="none" stroke="#7fdfc8" stroke-opacity="0.34" stroke-width="1"/>
-  <text x="74" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="10" font-weight="600" fill="#7fdfc8" letter-spacing="0.05em">SYSTEMS ARCHITECTURE · REPRODUCIBLE LINUX · PDF/UA-1</text>
+  <text x="74" y="66" class="mono" font-size="10" font-weight="600" fill="#7fdfc8" letter-spacing="0.05em">SYSTEMS ARCHITECTURE · REPRODUCIBLE LINUX · PDF/UA-1</text>
 
-  <text x="46" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="35" font-weight="750" fill="#f4f8fc" letter-spacing="-0.02em">Ryan Musante</text>
-  <text x="292" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#95bad2">·</text>
-  <text x="310" y="113" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#93d2fe" letter-spacing="-0.01em">Systems Engineering</text>
+  <text x="46" y="114" class="sans">
+    <tspan font-size="35" font-weight="700" fill="#f4f8fc" letter-spacing="-0.02em">Ryan Musante</tspan>
+    <tspan dx="6" font-size="22" font-weight="400" fill="#95bad2">·</tspan>
+    <tspan dx="6" dy="-1" font-size="21" font-weight="600" fill="#93d2fe" letter-spacing="-0.01em">Systems Engineering</tspan>
+  </text>
 
-  <text x="46" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.4" fill="#d0dce6">Idempotent CachyOS provisioning, drift verification, network security &amp; ISO 14289-1 manuals</text>
+  <text x="46" y="140" class="sans" font-size="12.4" fill="#d0dce6">Idempotent CachyOS provisioning, drift verification, network security &amp; ISO 14289-1 manuals</text>
 
   <!-- Domain Strip 01-02 -->
   <g transform="translate(46, 158)">
@@ -73,9 +79,9 @@
     <g clip-path="url(#strip-clip)">
       <rect width="3.5" height="44" rx="1.5" fill="#7fdfc8"/>
       <rect x="13" y="11" width="46" height="22" rx="4" fill="#182e3d" stroke="#53819d" stroke-width="1"/>
-      <text x="36" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#7fdfc8">01–02</text>
-      <text x="71" y="20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.4" font-weight="700" fill="#f4f8fc">Workstation, Live ISO, KVM Enclaves &amp; 7.312.0 Tuning Suite</text>
-      <text x="71" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#b4cadb">GTR9 Pro · Ryzen AI Max+ 395 · gfx1151 · 18 Files · 40 Gaming Levers</text>
+      <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7fdfc8">01–02</text>
+      <text x="71" y="20" class="sans" font-size="12.4" font-weight="700" fill="#f4f8fc">Workstation &amp; Reference Builds · Live ISO, KVM &amp; 7.312.0 Suite</text>
+      <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">GTR9 Pro · Ryzen AI Max+ 395 · gfx1151 · 18 Files · 40 Gaming Levers</text>
     </g>
   </g>
 
@@ -85,9 +91,9 @@
     <g clip-path="url(#strip-clip)">
       <rect width="3.5" height="44" rx="1.5" fill="#93d2fe"/>
       <rect x="13" y="11" width="46" height="22" rx="4" fill="#182c3d" stroke="#5580a0" stroke-width="1"/>
-      <text x="36" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#93d2fe">03–04</text>
-      <text x="71" y="20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.4" font-weight="700" fill="#f4f8fc">ASUS RT-BE92U 6 GHz Networking, WebHID Rules &amp; Keyboards</text>
-      <text x="71" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#b4cadb">20-Check SSH Audit · 18-Router v1.13 Report · Keychron &amp; Proton HID</text>
+      <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#93d2fe">03–04</text>
+      <text x="71" y="20" class="sans" font-size="12.4" font-weight="700" fill="#f4f8fc">Networking &amp; Keyboards · ASUS RT-BE92U 6 GHz, WebHID &amp; Input</text>
+      <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">20-Check SSH Audit · 18-Router v1.13 Report · Keychron &amp; Proton HID</text>
     </g>
   </g>
 
@@ -97,9 +103,9 @@
     <g clip-path="url(#strip-clip)">
       <rect width="3.5" height="44" rx="1.5" fill="#f5bc71"/>
       <rect x="13" y="11" width="46" height="22" rx="4" fill="#27241d" stroke="#8c7147" stroke-width="1"/>
-      <text x="36" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#ffd499">05–06</text>
-      <text x="71" y="20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.4" font-weight="700" fill="#f4f8fc">Apple TV 4K, Strategy Gaming, Device Firmware &amp; Print Catalogs</text>
-      <text x="71" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#b4cadb">RetroArch v5.8 · Steam Link 1440p · Zero Hour v6.0.1 · Books &amp; Print</text>
+      <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#ffd499">05–06</text>
+      <text x="71" y="20" class="sans" font-size="12.4" font-weight="700" fill="#f4f8fc">Games, Devices &amp; Collecting · Apple TV 4K, Strategy &amp; Print Guides</text>
+      <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">RetroArch v5.8 · Steam Link 1440p · Zero Hour v6.0.1 · Books &amp; Print</text>
     </g>
   </g>
 
@@ -109,44 +115,35 @@
   <!-- Right Column: Orthographic Strix Halo Multi-Chiplet SoC & 4-Node Ecosystem Schematic -->
   <!-- Bilaterally Symmetric 33px BGA-to-Node Differential 45-Degree PCB Bus Traces -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Top-Left Bus: BGA leads (817,122) & (817,140) -> Node TL borders (784,104) & (768,116) -->
     <path d="M817 122H802l-18-18" stroke="#7fdfc8" stroke-width="1.65"/>
     <path d="M817 140H792l-24-24" stroke="#93d2fe" stroke-opacity="0.75" stroke-width="1.3"/>
-    <!-- Bottom-Left Bus: BGA leads (817,208) & (817,226) -> Node BL borders (768,228) & (784,244) -->
     <path d="M817 208H788l-20 20" stroke="#93d2fe" stroke-width="1.65"/>
     <path d="M817 226H802l-18 18" stroke="#7fdfc8" stroke-opacity="0.72" stroke-width="1.3"/>
-    <!-- Top-Right Bus: BGA leads (983,122) & (983,140) -> Node TR borders (1016,104) & (1032,116) -->
     <path d="M983 122h15l18-18" stroke="#7fdfc8" stroke-width="1.65"/>
     <path d="M983 140h25l24-24" stroke="#93d2fe" stroke-opacity="0.75" stroke-width="1.3"/>
-    <!-- Bottom-Right Bus: BGA leads (983,208) & (983,226) -> Node BR borders (1032,228) & (1016,244) -->
     <path d="M983 208h29l20 20" stroke="#f5bc71" stroke-opacity="0.9" stroke-width="1.65"/>
     <path d="M983 226h15l18 18" stroke="#7fdfc8" stroke-opacity="0.72" stroke-width="1.3"/>
   </g>
 
   <!-- Central Multi-Chiplet Silicon Package (Strix Halo / Ryzen AI Max+ 395) -->
   <g transform="translate(824, 100)">
-    <!-- BGA / Package Leads (7 per side) -->
     <g stroke="#6b96b3" stroke-width="2" stroke-linecap="round">
       <path d="M24 -7v7M42 -7v7M60 -7v7M76 -7v7M92 -7v7M110 -7v7M128 -7v7"/>
       <path d="M24 148v7M42 148v7M60 148v7M76 148v7M92 148v7M110 148v7M128 148v7"/>
       <path d="M-7 22h7M-7 40h7M-7 58h7M-7 74h7M-7 90h7M-7 108h7M-7 126h7"/>
       <path d="M152 22h7M152 40h7M152 58h7M152 74h7M152 90h7M152 108h7M152 126h7"/>
     </g>
-    <!-- Interposer Substrate -->
     <rect width="152" height="148" rx="10" fill="url(#die-grad)" stroke="#7fdfc8" stroke-width="1.8"/>
     <rect x="6" y="6" width="140" height="136" rx="6" fill="none" stroke="#4f7996" stroke-width="1"/>
-    <!-- Pin-1 Gold Fiducial Triangle -->
     <polygon points="11,11 19,11 11,19" fill="#f5bc71"/>
-    <!-- Dual Zen 5 CCD Chiplets -->
     <rect x="14" y="14" width="58" height="28" rx="3" fill="#132534" stroke="#93d2fe" stroke-width="1.2"/>
-    <text x="43" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD0</text>
-    <text x="43" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#7fdfc8">8C · 32M L3</text>
+    <text x="43" y="27" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD0</text>
+    <text x="43" y="37" text-anchor="middle" class="mono" font-size="7.5" fill="#7fdfc8">8C · 32M L3</text>
 
     <rect x="80" y="14" width="58" height="28" rx="3" fill="#132534" stroke="#93d2fe" stroke-width="1.2"/>
-    <text x="109" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD1</text>
-    <text x="109" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#7fdfc8">8C · 32M L3</text>
+    <text x="109" y="27" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD1</text>
+    <text x="109" y="37" text-anchor="middle" class="mono" font-size="7.5" fill="#7fdfc8">8C · 32M L3</text>
 
-    <!-- Radeon 8060S gfx1151 40-CU Compute Die -->
     <rect x="14" y="49" width="124" height="58" rx="4" fill="#10212e" stroke="#7fdfc8" stroke-width="1.35"/>
     <g fill="#7fdfc8" fill-opacity="0.16" stroke="#7fdfc8" stroke-opacity="0.52" stroke-width="0.8">
       <rect x="20" y="55" width="24" height="11" rx="1.5"/>
@@ -158,49 +155,56 @@
       <rect x="79" y="70" width="24" height="11" rx="1.5"/>
       <rect x="108" y="70" width="24" height="11" rx="1.5"/>
     </g>
-    <text x="76" y="95" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="700" fill="#f4f8fc">RADEON 8060S · gfx1151</text>
-    <text x="76" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.2" fill="#7fdfc8">40 CU RDNA 3.5 · XDNA 2</text>
+    <text x="76" y="95" text-anchor="middle" class="mono" font-size="8.4" font-weight="700" fill="#f4f8fc">RADEON 8060S · gfx1151</text>
+    <text x="76" y="104" text-anchor="middle" class="mono" font-size="7.2" fill="#7fdfc8">40 CU RDNA 3.5 · XDNA 2</text>
 
-    <!-- 128 GB Unified Memory Controller Bar -->
     <rect x="14" y="114" width="124" height="20" rx="3" fill="#182734" stroke="#f5bc71" stroke-opacity="0.78" stroke-width="1.1"/>
-    <text x="76" y="127" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#ffd499">128 GB LPDDR5X UMA</text>
+    <text x="76" y="127" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#ffd499">128 GB LPDDR5X UMA</text>
   </g>
 
-  <!-- 4 Satellite Subsystem Nodes (Bilaterally Symmetric: Left x=642..784, Right x=1016..1156) -->
+  <!-- 4 Satellite Subsystem Nodes (Exact 140px = 140px Bilateral Symmetry: Left x=644..784, Right x=1016..1156) -->
   <!-- Node TL: Provision & Verify -->
-  <g transform="translate(642, 54)">
-    <rect width="142" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
+  <g transform="translate(644, 54)">
+    <rect width="140" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#7fdfc8"/>
-    <text x="22" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7fdfc8">PROVISION &amp; AUDIT</text>
-    <text x="12" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#eef5fa">ry-install 7.312.0</text>
-    <text x="12" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#b4cadb">ry-verify  --check</text>
+    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#7fdfc8">PROVISION &amp; AUDIT</text>
+    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">ry-install</text>
+    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">7.312.0</text>
+    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">ry-verify</text>
+    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">--check</text>
   </g>
 
   <!-- Node BL: ISO & KVM Enclave -->
-  <g transform="translate(642, 228)">
-    <rect width="142" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
+  <g transform="translate(644, 228)">
+    <rect width="140" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#93d2fe"/>
-    <text x="22" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#93d2fe">ISO &amp; KVM ENCLAVE</text>
-    <text x="12" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#eef5fa">Live ISO   7.312.0</text>
-    <text x="12" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#b4cadb">Air-Gap VM   7.3.0</text>
+    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#93d2fe">ISO &amp; KVM ENCLAVE</text>
+    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">Live ISO</text>
+    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">7.312.0</text>
+    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">Air-Gap VM</text>
+    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">7.3.0</text>
   </g>
 
   <!-- Node TR: RT-BE92U Network Core -->
   <g transform="translate(1016, 54)">
     <rect width="140" height="62" rx="6" fill="#132330" stroke="#4f7996" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#7fdfc8"/>
-    <text x="22" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7fdfc8">NETWORK CORE</text>
-    <text x="12" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#eef5fa">RT-BE92U SSH 1.9.1</text>
-    <text x="12" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#b4cadb">6 GHz MLO    v1.13</text>
+    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#7fdfc8">NETWORK CORE</text>
+    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">RT-BE92U SSH</text>
+    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">1.9.1</text>
+    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">6 GHz MLO</text>
+    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">v1.13</text>
   </g>
 
   <!-- Node BR: Logs & Technical Manuals -->
   <g transform="translate(1016, 228)">
     <rect width="140" height="62" rx="6" fill="#132330" stroke="#8f744c" stroke-width="1.2"/>
     <circle cx="13" cy="15" r="3" fill="#f5bc71"/>
-    <text x="22" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ffd499">LOGS &amp; MANUALS</text>
-    <text x="12" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#eef5fa">Log Builder 7.42.0</text>
-    <text x="12" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#b4cadb">13/14 PDFs · SHA256</text>
+    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#ffd499">LOGS &amp; MANUALS</text>
+    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">Log Builder</text>
+    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">7.42.0</text>
+    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">13/14 PDFs</text>
+    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">SHA256</text>
   </g>
 
   <!-- Plated Through-Hole Solder Vias at Node Port Borders -->
@@ -220,8 +224,8 @@
   <g stroke="#5e87a1" stroke-width="1">
     <path d="M46 322v-7M66 322v-4M86 322v-5M106 322v-4M126 322v-7M146 322v-4M166 322v-5M186 322v-4M206 322v-7M226 322v-4M246 322v-5M266 322v-4M286 322v-7"/>
   </g>
-  <path d="M642 316h24v-7h18v7h14v-4h16v4h24v-7h18v7h28" fill="none" stroke="#7fdfc8" stroke-opacity="0.78" stroke-width="1.3"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#95bad2" letter-spacing="0.06em">
+  <path d="M644 316h24v-7h18v7h14v-4h16v4h24v-7h18v7h26" fill="none" stroke="#7fdfc8" stroke-opacity="0.78" stroke-width="1.3"/>
+  <g class="mono" font-size="9.5" fill="#95bad2" letter-spacing="0.06em">
     <text x="306" y="320">25 PUBLIC REPOSITORIES · ZERO-DRIFT VERIFICATION</text>
     <text x="1154" y="320" text-anchor="end">ryanmusante.github.io // ISO 14289-1</text>
   </g>
