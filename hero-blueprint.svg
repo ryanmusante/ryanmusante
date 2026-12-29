@@ -1,10 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en-US" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="bp-title bp-desc">
-  <title id="bp-title">Ryan Musante · Systems Engineering Architecture Blueprint</title>
-  <desc id="bp-desc">Systems engineering blueprint (Revision 2.0.0) illustrating the 26-repository Ryan Musante portfolio: Beelink GTR9 Pro Ryzen AI Max+ 395 and Radeon 8060S gfx1151 7.312.0 CachyOS suite, 208-page PDF/X-4 Cover 3 tuning book, UEFI 1.13.0 catalog, Live ISO and KVM enclaves, ASUS RT-BE92U 10GbE and Wi-Fi 7 MLO network core, Linux input and 1440p streaming tooling, and 847 PDF pages across 16 standalone PDF guides (15 SHA-256 verified) plus three workstation companion PDFs.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en-US" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="bp-title" aria-describedby="bp-desc">
+  <title id="bp-title">Ryan Musante · Systems engineering</title>
+  <desc id="bp-desc">A circuit board connects a processor to the six sections of the directory. A terminal represents CachyOS, a cube represents builds, a network represents connectivity, a keyboard represents input, a controller represents games and a book represents reading.</desc>
   <defs>
     <style>
-      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+      :root {max-width: 100%; height: auto}
+      .sans {font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif}
+      .mono {font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace}
+      .digit {font-size: 26px; font-weight: 600; letter-spacing: 1px}
+      .icon {fill: none; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round}
+      .trace {fill: none; stroke-linecap: round; stroke-linejoin: round}
+      .detail {display: inline}
+      @media (max-width: 580px) {
+        .detail, .digit {display: none}
+        .left-icon {transform: translateX(30px) scale(1.08); transform-box: fill-box; transform-origin: center}
+        .right-icon {transform: translateX(-30px) scale(1.08); transform-box: fill-box; transform-origin: center}
+        .identity {transform: translate(-10px, -35px) scale(1.16)}
+        .identity text:last-child {font-size: 44px; transform: translateY(11px)}
+      }
     </style>
     <linearGradient id="bg-plate" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b141c"/>
@@ -33,238 +45,180 @@
       <path d="M80 0v80M0 80h80" stroke="#7fdfc8" stroke-opacity="0.065" stroke-width="1"/>
       <path d="M77 80h6M80 77v6M0 77v6M-3 80h6" stroke="#7fdfc8" stroke-opacity="0.18" stroke-width="1"/>
     </pattern>
-    <clipPath id="strip-clip">
-      <rect x="0" y="0" width="554" height="44" rx="6"/>
-    </clipPath>
+
   </defs>
 
-  <!-- Outer Blueprint Plate & Atmospheric Lighting (WCAG 1.4.11 >= 3.46:1 across GitHub Light #ffffff, Dark #0d1117 & Dimmed #22272e) -->
+  <!-- Circuit board and registration marks -->
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#bg-plate)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#cad-grid)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#glow-die)"/>
   <rect x="1" y="1" width="1198" height="354" rx="12" fill="url(#glow-title)"/>
   <rect x="1.5" y="1.5" width="1197" height="353" rx="11.5" fill="none" stroke="#537e9c" stroke-width="1.5"/>
   <rect x="10" y="10" width="1180" height="336" rx="7" fill="none" stroke="#7fdfc8" stroke-opacity="0.18" stroke-width="1"/>
-
-  <!-- Corner Registration Reticles & Top Datum Coordinate Bar (WCAG AAA >= 7.0:1) -->
   <path d="M18 34V18h16M1166 18h16v16M1182 322v16h-16M34 338H18v-16" fill="none" stroke="#7fdfc8" stroke-width="1.8" stroke-linecap="square"/>
-  <g class="mono" font-size="9.5" fill="#95bad2" letter-spacing="0.08em">
-    <text x="46" y="27">X:00 // ARCH-SPEC</text>
-    <text x="236" y="27">X:02 // GTR9-PRO-V2.2</text>
-    <text x="456" y="27">X:04 // LOCKSTEP-7.312.0</text>
-    <text x="692" y="27">X:06 // STRIX-HALO-DIE</text>
-    <text x="936" y="27">X:08 // RT-BE92U-MLO</text>
-    <text x="1152" y="27" text-anchor="end" font-weight="700" fill="#7fdfc8">REV 2.0.0</text>
+  <g class="trace" stroke="#537e9c" stroke-width="1.8">
+    <path d="M46 41H566l21 21h25M46 315H550l21-21h41"/>
+    <path d="M681 37h458M681 312h458" stroke-dasharray="1 10"/>
+    <path d="M646 37h20M646 312h20" stroke="#7fdfc8" stroke-width="4"/>
   </g>
-  <line x1="44" y1="35" x2="1156" y2="35" stroke="#36576e" stroke-width="1"/>
-  <line x1="44" y1="35" x2="212" y2="35" stroke="#7fdfc8" stroke-width="2"/>
-
-  <!-- Left Column: Eyebrow Telemetry Pill, Unified Architectural Title (<tspan>) & 3 Domain Plates -->
-  <rect x="46" y="49" width="384" height="24" rx="5" fill="#132431" stroke="#537e9c" stroke-width="1"/>
-  <circle cx="60" cy="61" r="3.5" fill="#7fdfc8"/>
-  <circle cx="60" cy="61" r="6.5" fill="none" stroke="#7fdfc8" stroke-opacity="0.34" stroke-width="1"/>
-  <text x="74" y="65" class="mono" font-size="10" font-weight="600" fill="#7fdfc8" letter-spacing="0.05em">SYSTEMS ARCHITECTURE · REPRODUCIBLE LINUX · PDF/UA-1</text>
-
-  <text x="46" y="112" class="sans">
-    <tspan font-size="35" font-weight="700" fill="#f4f8fc" letter-spacing="-0.02em">Ryan Musante</tspan>
-    <tspan dx="6" font-size="22" font-weight="400" fill="#95bad2">·</tspan>
-    <tspan dx="6" dy="-1" font-size="21" font-weight="600" fill="#93d2fe" letter-spacing="-0.01em">Systems Engineering</tspan>
-  </text>
-
-  <text x="46" y="137" class="sans" font-size="12.4" fill="#d0dce6">Idempotent CachyOS provisioning, drift verification, PDF/X-4 &amp; ISO 14289-1 manuals</text>
-
-  <!-- Domain Strip 01-02 -->
-  <g transform="translate(46, 154)">
-    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#537e9c" stroke-width="1"/>
-    <g clip-path="url(#strip-clip)">
-      <rect width="3.5" height="44" rx="1.5" fill="#7fdfc8"/>
-      <rect x="13" y="11" width="46" height="22" rx="4" fill="#182e3d" stroke="#5785a3" stroke-width="1"/>
-      <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7fdfc8">01–02</text>
-      <text x="71" y="20" class="sans" font-size="12.0" font-weight="700" fill="#f4f8fc">Workstation &amp; Reference Builds · 208-Page Book, ISO &amp; KVM</text>
-      <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">GTR9 Pro · 7.312.0 Suite · UEFI 1.13.0 · Book Rev 12 · 18 Files</text>
-    </g>
+  <g fill="#0e1a24" stroke="#7fdfc8" stroke-width="2">
+    <circle cx="612" cy="62" r="4"/>
+    <circle cx="612" cy="294" r="4"/>
   </g>
 
-  <!-- Domain Strip 03-04 -->
-  <g transform="translate(46, 206)">
-    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#537e9c" stroke-width="1"/>
-    <g clip-path="url(#strip-clip)">
-      <rect width="3.5" height="44" rx="1.5" fill="#93d2fe"/>
-      <rect x="13" y="11" width="46" height="22" rx="4" fill="#182c3d" stroke="#5785a3" stroke-width="1"/>
-      <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#93d2fe">03–04</text>
-      <text x="71" y="20" class="sans" font-size="12.0" font-weight="700" fill="#f4f8fc">Networking &amp; Keyboards · ASUS RT-BE92U 6 GHz, WebHID &amp; Input</text>
-      <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">20-Check SSH Audit · 18-Router v1.13 · Keychron 1.8.0 · Blush Rev 5</text>
-    </g>
+  <!-- Identity and site address -->
+  <g class="detail">
+    <circle cx="65" cy="66" r="6" fill="#7fdfc8"/>
+    <circle cx="65" cy="66" r="12" fill="none" stroke="#7fdfc8" stroke-opacity=".4" stroke-width="2"/>
+    <text x="92" y="73" class="mono" font-size="22" font-weight="700" letter-spacing="3" fill="#7fdfc8">CACHYOS / GTR9 PRO</text>
+    <path d="M52 282h21v-10h19v20h19v-20h19v10h21" class="trace" stroke="#f5bc71" stroke-width="3"/>
+    <text x="171" y="289" class="mono" font-size="22" letter-spacing="1" fill="#b4cadb">ryanmusante.github.io</text>
+  </g>
+  <g class="identity sans">
+    <text x="47" y="158" textLength="440" lengthAdjust="spacingAndGlyphs" font-size="65" font-weight="700" fill="#f4f8fc" letter-spacing="-2">Ryan Musante</text>
+    <text x="50" y="230" textLength="403" lengthAdjust="spacingAndGlyphs" font-size="39" font-weight="500" fill="#93d2fe" letter-spacing="-.7">Systems engineering</text>
   </g>
 
-  <!-- Domain Strip 05-06 -->
-  <g transform="translate(46, 258)">
-    <rect width="554" height="44" rx="6" fill="url(#card-grad)" stroke="#537e9c" stroke-width="1"/>
-    <g clip-path="url(#strip-clip)">
-      <rect width="3.5" height="44" rx="1.5" fill="#f5bc71"/>
-      <rect x="13" y="11" width="46" height="22" rx="4" fill="#27241d" stroke="#94784d" stroke-width="1"/>
-      <text x="36" y="26" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#ffd499">05–06</text>
-      <text x="71" y="20" class="sans" font-size="12.0" font-weight="700" fill="#f4f8fc">Games, Devices &amp; Collecting · Apple TV 4K, Strategy &amp; Print Guides</text>
-      <text x="71" y="35" class="mono" font-size="9.6" fill="#b4cadb">RetroArch v5.8 · Steam Link R23 · Zero Hour v6.0.1 · Print Rev 9</text>
-    </g>
+  <!-- Fourteen traces terminate at the numbered sections. -->
+  <g class="trace">
+    <path d="M817 122H804l-20-20" stroke="#7fdfc8" stroke-width="2.8"/>
+    <path d="M817 140H794l-26-26" stroke="#93d2fe" stroke-opacity="0.78" stroke-width="2.5"/>
+    <path d="M817 158H784" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="2.5"/>
+    <path d="M817 174H784" stroke="#7fdfc8" stroke-width="2.8"/>
+    <path d="M817 190H784" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="2.5"/>
+    <path d="M817 208H792l-24 24" stroke="#93d2fe" stroke-width="2.8"/>
+    <path d="M817 226H804l-20 20" stroke="#7fdfc8" stroke-opacity="0.75" stroke-width="2.5"/>
+
+    <path d="M983 122h13l20-20" stroke="#7fdfc8" stroke-width="2.8"/>
+    <path d="M983 140h23l26-26" stroke="#93d2fe" stroke-opacity="0.78" stroke-width="2.5"/>
+    <path d="M983 158h33" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="2.5"/>
+    <path d="M983 174h33" stroke="#7fdfc8" stroke-width="2.8"/>
+    <path d="M983 190h33" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="2.5"/>
+    <path d="M983 208h25l24 24" stroke="#f5bc71" stroke-opacity="0.9" stroke-width="2.8"/>
+    <path d="M983 226h13l20 20" stroke="#7fdfc8" stroke-opacity="0.75" stroke-width="2.5"/>
   </g>
 
-  <!-- Vertical Center Datum Divider -->
-  <line x1="622" y1="48" x2="622" y2="303" stroke="#36576e" stroke-width="1" stroke-dasharray="4 4"/>
-
-  <!-- Right Column: Full 14-Pin Differential PCB Bus Routing (Exact 33px = 33px Bilateral Symmetry) -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Left 7 Differential Traces (x=817 -> x=784/768) -->
-    <path d="M817 122H804l-20-20" stroke="#7fdfc8" stroke-width="1.65"/>
-    <path d="M817 140H794l-26-26" stroke="#93d2fe" stroke-opacity="0.78" stroke-width="1.3"/>
-    <path d="M817 158H784" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="1.25"/>
-    <path d="M817 174H784" stroke="#7fdfc8" stroke-width="1.65"/>
-    <path d="M817 190H784" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="1.25"/>
-    <path d="M817 208H792l-24 24" stroke="#93d2fe" stroke-width="1.65"/>
-    <path d="M817 226H804l-20 20" stroke="#7fdfc8" stroke-opacity="0.75" stroke-width="1.3"/>
-
-    <!-- Right 7 Differential Traces (x=983 -> x=1016/1032) -->
-    <path d="M983 122h13l20-20" stroke="#7fdfc8" stroke-width="1.65"/>
-    <path d="M983 140h23l26-26" stroke="#93d2fe" stroke-opacity="0.78" stroke-width="1.3"/>
-    <path d="M983 158h33" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="1.25"/>
-    <path d="M983 174h33" stroke="#7fdfc8" stroke-width="1.65"/>
-    <path d="M983 190h33" stroke="#93d2fe" stroke-opacity="0.72" stroke-width="1.25"/>
-    <path d="M983 208h25l24 24" stroke="#f5bc71" stroke-opacity="0.9" stroke-width="1.65"/>
-    <path d="M983 226h13l20 20" stroke="#7fdfc8" stroke-opacity="0.75" stroke-width="1.3"/>
-  </g>
-
-  <!-- Central Multi-Chiplet Silicon Package (Strix Halo / Ryzen AI Max+ 395) -->
+  <!-- Symbolic processor, with paired chiplets and a central array -->
   <g transform="translate(824, 100)">
-    <g stroke="#6b96b3" stroke-width="2" stroke-linecap="round">
+    <g stroke="#6b96b3" stroke-width="3" stroke-linecap="round">
       <path d="M24 -7v7M42 -7v7M60 -7v7M76 -7v7M92 -7v7M110 -7v7M128 -7v7"/>
       <path d="M24 148v7M42 148v7M60 148v7M76 148v7M92 148v7M110 148v7M128 148v7"/>
       <path d="M-7 22h7M-7 40h7M-7 58h7M-7 74h7M-7 90h7M-7 108h7M-7 126h7"/>
       <path d="M152 22h7M152 40h7M152 58h7M152 74h7M152 90h7M152 108h7M152 126h7"/>
     </g>
-    <rect width="152" height="148" rx="10" fill="url(#die-grad)" stroke="#7fdfc8" stroke-width="1.8"/>
+    <rect width="152" height="148" rx="10" fill="url(#die-grad)" stroke="#7fdfc8" stroke-width="2.5"/>
     <rect x="6" y="6" width="140" height="136" rx="6" fill="none" stroke="#537e9c" stroke-width="1"/>
     <polygon points="11,11 19,11 11,19" fill="#f5bc71"/>
-
-    <!-- Zen 5 Dual Chiplets + Infinity Fabric GMI3 Interconnect Ticks -->
-    <rect x="14" y="14" width="58" height="28" rx="3" fill="#132534" stroke="#93d2fe" stroke-width="1.2"/>
-    <text x="43" y="27" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD0</text>
-    <text x="43" y="37" text-anchor="middle" class="mono" font-size="7.5" fill="#7fdfc8">8C · 32M L3</text>
-
-    <rect x="80" y="14" width="58" height="28" rx="3" fill="#132534" stroke="#93d2fe" stroke-width="1.2"/>
-    <text x="109" y="27" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#e1f2ff">ZEN 5 CCD1</text>
-    <text x="109" y="37" text-anchor="middle" class="mono" font-size="7.5" fill="#7fdfc8">8C · 32M L3</text>
-
-    <path d="M29 42v7M43 42v7M57 42v7M95 42v7M109 42v7M123 42v7" stroke="#93d2fe" stroke-opacity="0.55" stroke-width="1.1"/>
-
-    <!-- Radeon 8060S RDNA 3.5 + XDNA 2 Compute & Media IOD -->
-    <rect x="14" y="49" width="124" height="58" rx="4" fill="#10212e" stroke="#7fdfc8" stroke-width="1.35"/>
-    <g fill="#7fdfc8" fill-opacity="0.18" stroke="#7fdfc8" stroke-opacity="0.56" stroke-width="0.85">
-      <rect x="20" y="55" width="24" height="11" rx="1.5"/>
-      <rect x="49" y="55" width="24" height="11" rx="1.5"/>
-      <rect x="79" y="55" width="24" height="11" rx="1.5"/>
-      <rect x="108" y="55" width="24" height="11" rx="1.5"/>
-      <rect x="20" y="70" width="24" height="11" rx="1.5"/>
-      <rect x="49" y="70" width="24" height="11" rx="1.5"/>
-      <rect x="79" y="70" width="24" height="11" rx="1.5"/>
-      <rect x="108" y="70" width="24" height="11" rx="1.5"/>
+    <g stroke="#93d2fe" stroke-width="1.5" fill="#193247">
+      <rect x="14" y="14" width="58" height="28" rx="3"/>
+      <rect x="80" y="14" width="58" height="28" rx="3"/>
+      <path d="M23 21v14m8-14v14m8-14v14m8-14v14m8-14v14m8-14v14M89 21v14m8-14v14m8-14v14m8-14v14m8-14v14m8-14v14" stroke-width="4"/>
+      <path d="M29 42v7M43 42v7M57 42v7M95 42v7M109 42v7M123 42v7"/>
     </g>
-    <text x="76" y="95" text-anchor="middle" class="mono" font-size="8.4" font-weight="700" fill="#f4f8fc">RADEON 8060S · gfx1151</text>
-    <text x="76" y="104" text-anchor="middle" class="mono" font-size="7.2" fill="#7fdfc8">40 CU RDNA 3.5 · XDNA 2</text>
-
-    <path d="M32 107v7M54 107v7M76 107v7M98 107v7M120 107v7" stroke="#f5bc71" stroke-opacity="0.55" stroke-width="1.1"/>
-
-    <!-- 256-Bit LPDDR5X-8000 Unified Memory Controller -->
-    <rect x="14" y="114" width="124" height="20" rx="3" fill="#182734" stroke="#f5bc71" stroke-opacity="0.85" stroke-width="1.15"/>
-    <text x="76" y="127" text-anchor="middle" class="mono" font-size="8.1" font-weight="700" fill="#ffd499">128 GB LPDDR5X-8000</text>
+    <rect x="14" y="49" width="124" height="58" rx="4" fill="#10212e" stroke="#7fdfc8" stroke-width="1.7"/>
+    <g fill="#7fdfc8" fill-opacity=".32" stroke="#7fdfc8" stroke-width="1.5">
+      <rect x="21" y="56" width="23" height="19" rx="2"/>
+      <rect x="50" y="56" width="23" height="19" rx="2"/>
+      <rect x="79" y="56" width="23" height="19" rx="2"/>
+      <rect x="108" y="56" width="23" height="19" rx="2"/>
+      <rect x="21" y="81" width="23" height="19" rx="2"/>
+      <rect x="50" y="81" width="23" height="19" rx="2"/>
+      <rect x="79" y="81" width="23" height="19" rx="2"/>
+      <rect x="108" y="81" width="23" height="19" rx="2"/>
+    </g>
+    <g stroke="#f5bc71" stroke-width="1.5">
+      <path d="M32 107v7M54 107v7M76 107v7M98 107v7M120 107v7"/>
+      <rect x="14" y="114" width="124" height="20" rx="3" fill="#332c23"/>
+      <path d="M24 120v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8" stroke-width="4"/>
+    </g>
   </g>
 
-  <!-- 6 Satellite Subsystem Nodes (Exact 140px = 140px Bilateral Symmetry & Exact y=174.0 Midpoint on Middle Nodes) -->
-  <g transform="translate(644, 52)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
-    <circle cx="13" cy="15" r="3" fill="#7fdfc8"/>
-    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#7fdfc8">PROVISION &amp; AUDIT</text>
-    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">ry-install</text>
-    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">7.312.0</text>
-    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">ry-verify</text>
-    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">--check</text>
+  <!-- The numbering follows the README from top to bottom in each column. -->
+  <g class="mono">
+    <!-- Terminal -->
+    <g transform="translate(644 52)">
+      <rect width="140" height="62" rx="8" fill="url(#card-grad)" stroke="#6188a4" stroke-width="1.7"/>
+      <text class="digit" x="100" y="40" text-anchor="middle" fill="#7fdfc8">01</text>
+      <g transform="translate(40 31)" stroke="#7fdfc8">
+        <g class="icon left-icon">
+          <rect x="-20" y="-15" width="40" height="30" rx="4"/>
+          <path d="M-11 -6l7 6-7 6M1 6h10"/>
+        </g>
+      </g>
+    </g>
+    <!-- Builds -->
+    <g transform="translate(644 148)">
+      <rect width="140" height="52" rx="8" fill="url(#card-grad)" stroke="#6188a4" stroke-width="1.7"/>
+      <text class="digit" x="100" y="35" text-anchor="middle" fill="#7fdfc8">02</text>
+      <g transform="translate(40 26)" stroke="#7fdfc8">
+        <g class="icon left-icon">
+          <path d="M0-18 17-9V9L0 18-17 9V-9ZM-17-9 0 0 17-9M0 0V18M-9-13l17 9"/>
+        </g>
+      </g>
+    </g>
+    <!-- Networking -->
+    <g transform="translate(644 232)">
+      <rect width="140" height="62" rx="8" fill="url(#card-grad)" stroke="#6188a4" stroke-width="1.7"/>
+      <text class="digit" x="100" y="40" text-anchor="middle" fill="#93d2fe">03</text>
+      <g transform="translate(40 31)" stroke="#93d2fe">
+        <g class="icon left-icon">
+          <circle cx="0" cy="-12" r="6"/>
+          <circle cx="-15" cy="11" r="6"/>
+          <circle cx="15" cy="11" r="6"/>
+          <path d="M-4-7-12 6M4-7 12 6M-9 11H9"/>
+        </g>
+      </g>
+    </g>
+    <!-- Keyboard -->
+    <g transform="translate(1016 52)">
+      <rect width="140" height="62" rx="8" fill="url(#card-grad)" stroke="#6188a4" stroke-width="1.7"/>
+      <text class="digit" x="40" y="40" text-anchor="middle" fill="#93d2fe">04</text>
+      <g transform="translate(100 31)" stroke="#93d2fe">
+        <g class="icon right-icon">
+          <rect x="-23" y="-14" width="46" height="28" rx="4"/>
+          <path d="M-16-6h1m7 0h1m7 0h1m7 0h1m7 0h1M-16 0h1m7 0h1m7 0h1m7 0h1m7 0h1M-16 6h1m7 0H8m7 0h1"/>
+        </g>
+      </g>
+    </g>
+    <!-- Controller -->
+    <g transform="translate(1016 148)">
+      <rect width="140" height="52" rx="8" fill="url(#card-grad)" stroke="#6188a4" stroke-width="1.7"/>
+      <text class="digit" x="40" y="35" text-anchor="middle" fill="#ffd499">05</text>
+      <g transform="translate(100 26)" stroke="#ffd499">
+        <g class="icon right-icon">
+          <path d="M-14-13Q-20-13-22-3L-25 10Q-25 21-16 14L-9 7H9L16 14Q25 21 25 10L22-3Q20-13 14-13Z"/>
+          <path d="M-16-3h10m-5-5V2M9-1h.1M15-6h.1" stroke-width="3.4"/>
+        </g>
+      </g>
+    </g>
+    <!-- Open book -->
+    <g transform="translate(1016 232)">
+      <rect width="140" height="62" rx="8" fill="url(#card-grad)" stroke="#6188a4" stroke-width="1.7"/>
+      <text class="digit" x="40" y="40" text-anchor="middle" fill="#ffd499">06</text>
+      <g transform="translate(100 31)" stroke="#ffd499">
+        <g class="icon right-icon">
+          <path d="M0-11Q-10-17-22-15V12Q-9 10 0 16Q9 10 22 12V-15Q10-17 0-11V16"/>
+          <path d="M-15-7l8 2M-15 0l8 2M15-7 7-5M15 0 7 2" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
   </g>
 
-  <g transform="translate(644, 148)">
-    <rect width="140" height="52" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
-    <circle cx="13" cy="14" r="2.8" fill="#7fdfc8"/>
-    <text x="22" y="17" class="mono" font-size="9.2" font-weight="700" fill="#7fdfc8">TUNING BOOK · R12</text>
-    <text x="12" y="31" class="mono" font-size="9.1" fill="#eef5fa">208p PDF/X-4</text>
-    <text x="128" y="31" text-anchor="end" class="mono" font-size="9.1" fill="#eef5fa">Cover 3</text>
-    <text x="12" y="44" class="mono" font-size="9.1" fill="#b4cadb">UEFI 1.13.0</text>
-    <text x="128" y="44" text-anchor="end" class="mono" font-size="9.1" fill="#b4cadb">918 Opt</text>
-  </g>
-
-  <g transform="translate(644, 232)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
-    <circle cx="13" cy="15" r="3" fill="#93d2fe"/>
-    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#93d2fe">ISO &amp; KVM ENCLAVE</text>
-    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">Live ISO</text>
-    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">7.312.0</text>
-    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">Air-Gap VM</text>
-    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">7.3.0</text>
-  </g>
-
-  <g transform="translate(1016, 52)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
-    <circle cx="13" cy="15" r="3" fill="#7fdfc8"/>
-    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#7fdfc8">NETWORK CORE</text>
-    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">RT-BE92U SSH</text>
-    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">1.9.1</text>
-    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">6 GHz MLO</text>
-    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">v1.13</text>
-  </g>
-
-  <g transform="translate(1016, 148)">
-    <rect width="140" height="52" rx="6" fill="#132330" stroke="#537e9c" stroke-width="1.2"/>
-    <circle cx="13" cy="14" r="2.8" fill="#93d2fe"/>
-    <text x="22" y="17" class="mono" font-size="9.2" font-weight="700" fill="#93d2fe">INPUT &amp; STREAMING</text>
-    <text x="12" y="31" class="mono" font-size="9.1" fill="#eef5fa">Keychron</text>
-    <text x="128" y="31" text-anchor="end" class="mono" font-size="9.1" fill="#eef5fa">1.8.0</text>
-    <text x="12" y="44" class="mono" font-size="9.1" fill="#b4cadb">Steam R23</text>
-    <text x="128" y="44" text-anchor="end" class="mono" font-size="9.1" fill="#b4cadb">1440p60</text>
-  </g>
-
-  <g transform="translate(1016, 232)">
-    <rect width="140" height="62" rx="6" fill="#132330" stroke="#94784d" stroke-width="1.2"/>
-    <circle cx="13" cy="15" r="3" fill="#f5bc71"/>
-    <text x="22" y="18" class="mono" font-size="9.5" font-weight="700" fill="#ffd499">LOGS &amp; MANUALS</text>
-    <text x="12" y="34" class="mono" font-size="9.4" fill="#eef5fa">Log Builder</text>
-    <text x="128" y="34" text-anchor="end" class="mono" font-size="9.4" fill="#eef5fa">7.42.0</text>
-    <text x="12" y="49" class="mono" font-size="9.4" fill="#b4cadb">15/16 PDFs</text>
-    <text x="128" y="49" text-anchor="end" class="mono" font-size="9.4" fill="#b4cadb">SHA256</text>
-  </g>
-
-  <!-- Plated Through-Hole Solder Vias Across All 14 Node Port Terminations -->
-  <g fill="#0e1a24" stroke-width="1.45">
-    <circle cx="784" cy="102" r="2.6" stroke="#7fdfc8"/>
-    <circle cx="768" cy="114" r="2.6" stroke="#93d2fe"/>
-    <circle cx="784" cy="158" r="2.4" stroke="#93d2fe"/>
-    <circle cx="784" cy="174" r="2.6" stroke="#7fdfc8"/>
-    <circle cx="784" cy="190" r="2.4" stroke="#93d2fe"/>
-    <circle cx="768" cy="232" r="2.6" stroke="#93d2fe"/>
-    <circle cx="784" cy="246" r="2.6" stroke="#7fdfc8"/>
-    <circle cx="1016" cy="102" r="2.6" stroke="#7fdfc8"/>
-    <circle cx="1032" cy="114" r="2.6" stroke="#93d2fe"/>
-    <circle cx="1016" cy="158" r="2.4" stroke="#93d2fe"/>
-    <circle cx="1016" cy="174" r="2.6" stroke="#7fdfc8"/>
-    <circle cx="1016" cy="190" r="2.4" stroke="#93d2fe"/>
-    <circle cx="1032" cy="232" r="2.6" stroke="#f5bc71"/>
-    <circle cx="1016" cy="246" r="2.6" stroke="#7fdfc8"/>
-  </g>
-
-  <!-- Bottom Datum Bar, Vernier Ticks, Synchronous Telemetry Waveform & Lower Telemetry Channel (Zero Descender Overlap) -->
-  <line x1="44" y1="315" x2="1156" y2="315" stroke="#36576e" stroke-width="1"/>
-  <g stroke="#5e87a1" stroke-width="1">
-    <path d="M46 315v-6M66 315v-3.5M86 315v-4.5M106 315v-3.5M126 315v-6M146 315v-3.5M166 315v-4.5M186 315v-3.5M206 315v-6M226 315v-3.5M246 315v-4.5M266 315v-3.5M286 315v-6"/>
-  </g>
-  <path d="M644 315h24v-6h18v6h14v-3.5h16v3.5h24v-6h18v6h26" fill="none" stroke="#7fdfc8" stroke-opacity="0.78" stroke-width="1.3"/>
-  <g class="mono" font-size="9.5" letter-spacing="0.06em">
-    <text x="46" y="331" fill="#95bad2">26 PUBLIC REPOSITORIES · 847 PDF PAGES · ZERO-DRIFT · WCAG 2.2 AA/AAA</text>
-    <text x="1152" y="331" text-anchor="end" fill="#7fdfc8">ryanmusante.github.io // ISO 14289-1</text>
+  <!-- Through-hole terminations -->
+  <g fill="#0e1a24" stroke-width="2.5">
+    <circle cx="784" cy="102" r="4" stroke="#7fdfc8"/>
+    <circle cx="768" cy="114" r="4" stroke="#93d2fe"/>
+    <circle cx="784" cy="158" r="4" stroke="#93d2fe"/>
+    <circle cx="784" cy="174" r="4" stroke="#7fdfc8"/>
+    <circle cx="784" cy="190" r="4" stroke="#93d2fe"/>
+    <circle cx="768" cy="232" r="4" stroke="#93d2fe"/>
+    <circle cx="784" cy="246" r="4" stroke="#7fdfc8"/>
+    <circle cx="1016" cy="102" r="4" stroke="#7fdfc8"/>
+    <circle cx="1032" cy="114" r="4" stroke="#93d2fe"/>
+    <circle cx="1016" cy="158" r="4" stroke="#93d2fe"/>
+    <circle cx="1016" cy="174" r="4" stroke="#7fdfc8"/>
+    <circle cx="1016" cy="190" r="4" stroke="#93d2fe"/>
+    <circle cx="1032" cy="232" r="4" stroke="#f5bc71"/>
+    <circle cx="1016" cy="246" r="4" stroke="#7fdfc8"/>
   </g>
 </svg>
