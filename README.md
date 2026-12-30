@@ -8,7 +8,7 @@
 
 # <a id="ryan-musante--systems-engineering"></a>CachyOS tools and field guides
 
-CachyOS tools for the Beelink GTR9 Pro and write field guides on networking, keyboards, gaming and comics
+CachyOS tools for the Beelink GTR9 Pro and field guides on networking, keyboards, gaming and comics
 
 [Workstation](#workstation) · [Builds](#builds) · [Networking](#networking) · [Keyboards](#input) · [Games&nbsp;and&nbsp;devices](#games) · [Reading](#reading)
 
