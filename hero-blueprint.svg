@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="en-US" role="img" aria-labelledby="title desc" viewBox="0 0 1200 360" width="1200" height="360" color-interpolation="sRGB" color-interpolation-filters="sRGB" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
   <title id="title">Ryan Musante · Systems Engineering</title>
-  <desc id="desc">An illustrated multi-chiplet workstation processor with copper and cyan circuit traces beside Ryan Musante’s name. Project index at ryanmusante.github.io.</desc>
+  <desc id="desc">An illustrated multi-chiplet workstation processor with copper and cyan circuit traces beside Ryan Musante’s name. The wide layout includes the caption “CachyOS / GTR9 Pro”. Project index at ryanmusante.github.io.</desc>
   <defs>
     <style>
       :root {max-width:100%;height:auto;color-scheme:dark}

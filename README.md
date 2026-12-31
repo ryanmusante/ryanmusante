@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero-blueprint.svg" alt="Ryan Musante · Systems Engineering. Project index at ryanmusante.github.io." width="100%">
+  <img src="hero-blueprint.svg" alt="Ryan Musante · Systems Engineering. CachyOS / GTR9 Pro. Project index at ryanmusante.github.io." width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 # <a id="ryan-musante--systems-engineering"></a>CachyOS tools and field guides
 
-CachyOS tools for the Beelink GTR9 Pro and field guides on networking, keyboards, gaming and comics
+Start with the Beelink GTR9 Pro tools or browse field guides on networking, keyboards, gaming and comics.
 
 [Workstation](#workstation) · [Builds](#builds) · [Networking](#networking) · [Keyboards](#input) · [Games&nbsp;and&nbsp;devices](#games) · [Reading](#reading)
 
@@ -24,11 +24,11 @@ Use **[ry-verify][verifier]** to check the installed profile and **[ry-install][
 
 ### [ry-install][ry-install]
 
-`7.313.0` · The [unattended installer][installer] upgrades the system, manages 18 files and removes packages. It blocks new inbound SSH, disables sleep, hibernation and IPv6 and requests the `US` Wi-Fi region. [Plan remote access][install-ssh] first.
+`7.313.0` · The [unattended installer][installer] upgrades the system and manages 18 files. It targets nine packages for removal but keeps any that other packages require. It blocks new inbound SSH, disables sleep, hibernation and IPv6 and requests the `US` Wi-Fi region. [Plan remote access][install-ssh] first.
 
 **Test a full backup.** Disable idle suspend and close other package managers. Save `/boot/loader/entries/` separately. With `REMOVE_EXISTING=yes`, installation and kernel upgrades can delete every `*.conf` entry there.
 
-**Do not reboot** after a boot-critical failure or an interrupted package or boot step. Follow the recovery guide on pages 5 and 17. Rerun the failed operation successfully. Check regenerated entries, restore custom and dual-boot entries and use the checklist on page 20.\
+**Do not reboot** after exit `4`, a boot-critical failure or an interrupted package or boot step. See pages 5–6 and 17 of the recovery guide. Repair interrupted hooks and package scriptlets before retrying. Confirm the failed step succeeded. Check regenerated entries, restore custom and dual-boot entries and use the checklist on page 20.\
 [Requirements][install-prereqs] · [Boot entry changes][install-boot] · [Package removals][install-packages] · [Recovery guide (PDF)][install-pdf]
 
 ### [ry-verify][ry-verify]
@@ -40,8 +40,8 @@ The silent `--check` covers a subset. Read `$status` immediately in Fish. `0` me
 
 ### [Boot log analysis][gtr9-postboot-log-analysis]
 
-`7.43.0` · Capture a private bug report and decline upload. Start ry-verify with `--verify` within five minutes on the [same boot][report-pairing]. Use its full JSONL log. Pass `--no-attach` and check the PDF and JSON for private data.\
-[Log requirements][log-usage] · [Report builder][log-script] · [Post-boot guide (PDF)][log-pdf]
+`7.43.0` · Capture a private bug report and decline upload. Start ry-verify with `--verify` within five minutes on the [same boot][report-pairing]. Use its full JSONL log. Use `--no-attach` to omit raw logs. Pass an earlier JSON summary to `--compare` to compare runs. Check the PDF and optional JSON for private data.\
+[Log inputs][log-usage] · [Report builder][log-script] · [Post-boot guide (PDF)][log-pdf]
 
 ### [Dashboard][ry-dashboard]
 
@@ -52,7 +52,7 @@ The silent `--check` covers a subset. Read `$status` immediately in Fish. `0` me
 
 ### [GTR9 Pro UEFI][gtr9-pro-bios-reference]
 
-`1.14.6` · Disconnect update media before identifying the board and BIOS. Compare 918 defaults from `GTRPRPI1001C` with saved settings and Linux readings. Confirm firmware compatibility with Beelink.\
+`1.14.6` · Disconnect update media before identifying the board and BIOS. The guide lists 918 settings in `GTRPRPI1001C` and marks 900 standard defaults. Compare them with saved settings and Linux readings. Confirm firmware compatibility with Beelink.\
 [UEFI guide (PDF)][bios-pdf] · [Board identification][bios-machine] · [Linux checks][bios-checks] · [Verify UEFI guide][bios-digest]
 
 ### [CachyOS tuning][cachyos-tuning-audit]
@@ -62,7 +62,7 @@ The silent `--check` covers a subset. Read `$status` immediately in Fish. `0` me
 
 ### [GTR9 live ISO][cachyos-gtr9-iso]
 
-`7.312.0` · Stage the [pinned 7.312.0 scripts][iso-sources] in separate checkouts. Build in isolation because the builder can modify `/usr/bin/mkarchiso`. Verify the image and test in a disposable networked UEFI VM. Calamares applies the profile automatically.\
+`7.312.0` · Stage the [pinned scripts][iso-sources] in separate checkouts on a rebooted GTR9 Pro running the 7.312.0 profile. Setup checks 17 files from that host. Build in isolation because the builder can modify `/usr/bin/mkarchiso`. Verify the image and test in a disposable networked UEFI VM. Calamares applies the profile automatically.\
 [Setup script][iso-setup] · [Source revisions][iso-sources] · [Build guide][iso-build]
 
 ### [ISO builder fork][CachyOS-Live-ISO]
@@ -91,7 +91,7 @@ The GTR9 kit fetches upstream commit `8881bd4b`. This fork mirrors that revision
 
 ### [Mechanical keyboards][mechanical-keyboards-and-accessories]
 
-Rev. 59 · Compare 32 keyboards, 143 accessories and three builds in the 115-page PDF/X-4 and PDF/UA-1 guide (`Coated FOGRA39`, 0.125 in bleed). Find the Mecha 65 desk card on page 95 and strap instructions on pages 103–104.\
+Rev. 59 · Compare 32 keyboards, 143 accessories and three builds in the 115-page guide. It targets PDF/X-4 and PDF/UA-1 with `Coated FOGRA39` and 0.125 in bleed. See the Mecha 65 desk card on page 95. The decorative strap ideas on pages 103–104 are untested.\
 [Field guide (PDF)][keys-pdf] · [Verify field guide][keys-digest]
 
 ### [PBTfans Blush][pbtfans-blush-buying-guide]
@@ -106,14 +106,14 @@ Rev. 5 · Check the delivered price of an assembled Evo75 and a Blush Base Kit i
 
 ### [Joystick checks][joystick-ignore-check]
 
-`1.13.6` · If typing triggers controller prompts, exit Steam and check the game’s stored settings. Match device IDs and compare Proton traces with `--proton-log`.\
+`1.13.6` · If typing triggers controller prompts, exit Steam and check the game’s stored settings. Match device IDs. Run `--proton-log` separately on each trace and compare the last session from each.\
 [Python script][joystick-script] · [Game settings][joy-game] · [Proton checks][joystick-proton] · [Runtime trace][joy-trace]
 
 ## <a id="05--games-and-other-devices--06--reading-and-collecting"></a><a id="05--games-and-devices--06--reading-and-collecting"></a><a id="05--games-and-other-devices-apple-tv-4k-cachyos-gaming-crostini--firmware"></a><a id="games"></a>05 · [Games and other devices](https://ryanmusante.github.io/#games-and-other-devices)
 
 ### [RetroArch on Apple TV 4K][retroarch-appletv4k]
 
-Edition 6 · Compare two off-device backups before replacing the global configuration with v5.8. If the upload is unconfirmed, keep RetroArch open and follow the **[recovery steps][tv-recovery]**. Do not rerun the installer.\
+Edition 6 · Compare two off-device backups. Use WebDAV on a trusted LAN to replace `/config/retroarch.cfg` with v5.8. If the upload is unconfirmed, keep RetroArch open and follow the **[recovery steps][tv-recovery]**. Do not rerun the installer.\
 [Setup guide (PDF)][tv-pdf] · [Global profile][tv-config] · [Backup steps][tv-backup]
 
 ### [RetroArch cores][retroarch-configs]
@@ -133,7 +133,7 @@ Rev. 23 · Test 1440p at 60 fps from CachyOS to Apple TV 4K. Start at 40 Mbit/s.
 
 ### [Zero Hour Reforged][zero-hour-reforged-linux-guide]
 
-Rev. 59 · For v6.0.1, start on page 16. Use licensed *Generals* and *Zero Hour* data. Back up the entire profile outside the build tree. Use matching versions for multiplayer.\
+Rev. 59 · Use licensed *Generals* and *Zero Hour* data. For v6.0.1, see page 20 for standalone downloads or pages 3 and 16 for source builds. Close the game and back up the entire profile. Keep `profile.tar.gz` and `SHA256SUMS` together outside the build tree. Use matching versions for multiplayer.\
 [Game guide (PDF)][zh-pdf] · [Backup script][zh-script]
 
 ### [ry-crostini][ry-crostini]
@@ -143,12 +143,12 @@ Rev. 59 · For v6.0.1, start on page 16. Use licensed *Generals* and *Zero Hour*
 
 ### [Kenwood DDX57][kenwood-ddx57-firmware-update-guide]
 
-`1.3.0` · DDX5707S and DDX57S only. Match the region, APP and MCU before downloading. After any update attempt, go to page 8.\
+`1.3.0` · DDX5707S and DDX57S only. After any update attempt, go to page 8. Before downloading, match the region, APP and MCU. Wait if the official portal is offline.\
 [Firmware guide (PDF)][ddx-pdf] · [Version pairs][ddx-pairs] · [Kenwood portal][kenwood]
 
 ## <a id="06--reading-and-collecting--portfolio-architecture-26-repository-catalog"></a><a id="reading"></a>06 · [Reading and collecting](https://ryanmusante.github.io/#reading-and-collecting)
 
-### [Horror and Rome in comics][reading-collecting-horror-rome-comics]
+### [Horror and Rome in Comics][reading-collecting-horror-rome-comics]
 
 Rev. 18.2 · Browse 288 entries across 135 pages. Start with horror on page 5 or ancient Rome on page 87. Compare six publisher covers on pages 81–83. The title and creator indexes begin on pages 128 and 132.\
 [Reading guide (PDF)][rome-pdf] · [Verify reading guide][rome-verify]
@@ -160,7 +160,7 @@ Rev. 9 · Price one color copy, review a proof or identify one of 67 crowdfunded
 
 ## <a id="architecture-index-profile--upstream-build-repositories-26-repository-catalog"></a><a id="architecture-index--profile-repositories-25-repository-catalog"></a>About this directory
 
-Index 2.0.6 covers 26 public repositories, including 23 projects, the ISO builder fork, this profile and the index itself. [Check the scripts and 19 PDFs (854 pages)][checks].
+Index 2.0.7 covers 26 public repositories, including 23 projects, the ISO builder fork, this profile and the index itself. [Check the scripts and 19 PDFs (854 pages)][checks].
 
 **[Project index][site]** · [Site source][site-source] · [Styles][site-css] · [Social card][site-art] · [Site license (MIT)][site-license]\
 **[GitHub profile][profile]** · [Profile artwork](./hero-blueprint.svg) · [Profile license (MIT)](./LICENSE)
