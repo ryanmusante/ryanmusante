@@ -20,7 +20,7 @@ Use **[ry-verify][verifier]** to check the installed profile and **[ry-install][
 
 **Standalone install** · Pair both scripts at **7.313.0**. [Verify the downloads][checks]. Use Fish 3.6 or later with `regex-easyesc` enabled. Run `sudo -v`, then launch each script as your regular user.
 
-**Existing installs** · Match the verifier to the deployed version. The [installer tag][old-installer] points to 7.154.1 and the [verifier tag][verify-tag] to 7.312.0. The ISO kit and KVM guide use the [7.312.0 pair][iso-sources].
+**Existing installs** · Match the verifier to the deployed version. The ISO kit and KVM guide use the [7.312.0 pair][iso-sources].
 
 ### [ry-install][ry-install]
 
@@ -52,7 +52,7 @@ The silent `--check` covers a subset. Read `$status` immediately in Fish. `0` me
 
 ### [GTR9 Pro UEFI][gtr9-pro-bios-reference]
 
-`1.14.6` · Disconnect update media before identifying the board and BIOS. The guide lists 918 settings in `GTRPRPI1001C` and marks 900 standard defaults. Compare them with saved settings and Linux readings. Confirm firmware compatibility with Beelink.\
+`1.14.6` · Disconnect update media before identifying the board and BIOS. The guide lists 918 settings in `GTRPRPI1001C` and marks 900 standard defaults. Compare them with saved settings and Linux readings. The 85 W limits are specific to the tuning profile. Confirm firmware compatibility with Beelink.\
 [UEFI guide (PDF)][bios-pdf] · [Board identification][bios-machine] · [Linux checks][bios-checks] · [Verify UEFI guide][bios-digest]
 
 ### [CachyOS tuning][cachyos-tuning-audit]
@@ -62,7 +62,7 @@ The silent `--check` covers a subset. Read `$status` immediately in Fish. `0` me
 
 ### [GTR9 live ISO][cachyos-gtr9-iso]
 
-`7.312.0` · Stage the [pinned scripts][iso-sources] in separate checkouts on a rebooted GTR9 Pro running the 7.312.0 profile. Setup checks 17 files from that host. Build in isolation because the builder can modify `/usr/bin/mkarchiso`. Verify the image and test in a disposable networked UEFI VM. Calamares applies the profile automatically.\
+`7.312.0` · Stage the [pinned scripts][iso-sources] in separate checkouts on a rebooted GTR9 Pro running the 7.312.0 profile. As the desktop user, run `sudo -v` before `setup.fish`. Setup checks 17 host files. Build in isolation because the builder can modify `/usr/bin/mkarchiso`. Verify the image and test in a disposable networked UEFI VM. Calamares applies the profile automatically.\
 [Setup script][iso-setup] · [Source revisions][iso-sources] · [Build guide][iso-build]
 
 ### [ISO builder fork][CachyOS-Live-ISO]
@@ -106,14 +106,14 @@ Rev. 5 · Check the delivered price of an assembled Evo75 and a Blush Base Kit i
 
 ### [Joystick checks][joystick-ignore-check]
 
-`1.13.6` · If typing triggers controller prompts, exit Steam and check the game’s stored settings. Match device IDs. Run `--proton-log` separately on each trace and compare the last session from each.\
+`1.13.6` · If typing triggers controller prompts, exit Steam and check the game’s stored settings. Match device IDs and save each trace before the next run. Run `--proton-log` separately on each file and compare the last sessions.\
 [Python script][joystick-script] · [Game settings][joy-game] · [Proton checks][joystick-proton] · [Runtime trace][joy-trace]
 
 ## <a id="05--games-and-other-devices--06--reading-and-collecting"></a><a id="05--games-and-devices--06--reading-and-collecting"></a><a id="05--games-and-other-devices-apple-tv-4k-cachyos-gaming-crostini--firmware"></a><a id="games"></a>05 · [Games and other devices](https://ryanmusante.github.io/#games-and-other-devices)
 
 ### [RetroArch on Apple TV 4K][retroarch-appletv4k]
 
-Edition 6 · Compare two off-device backups. Use WebDAV on a trusted LAN to replace `/config/retroarch.cfg` with v5.8. If the upload is unconfirmed, keep RetroArch open and follow the **[recovery steps][tv-recovery]**. Do not rerun the installer.\
+Edition 6 · Compare two off-device backups. With no game open, turn off **Save Configuration on Quit**. Use WebDAV on a trusted LAN to replace `/config/retroarch.cfg` with v5.8. If the upload is unconfirmed, keep RetroArch open and follow the **[recovery steps][tv-recovery]**. Do not rerun the installer. After verifying the file, force-quit without saving. Reopen, wait for assets, check directories and save settings, then select **Save Current Configuration**.\
 [Setup guide (PDF)][tv-pdf] · [Global profile][tv-config] · [Backup steps][tv-backup]
 
 ### [RetroArch cores][retroarch-configs]
@@ -123,7 +123,7 @@ Edition 6 · Compare two off-device backups. Use WebDAV on a trusted LAN to repl
 
 ### [Steam Link][pc-to-tv-game-streaming-1440p]
 
-Rev. 23 · Test 1440p at 60 fps from CachyOS to Apple TV 4K. Start at 40 Mbit/s. Repeat the same scene and check the decoder resolution and frame rate.\
+Rev. 23 · Test 1440p at 60 fps from CachyOS to Apple TV 4K. Set a 40 Mbit/s cap. Run the same three-minute scene twice and record the received resolution and client frame rate.\
 [Streaming guide (PDF)][steam-pdf] · [Host checks][steam-host]
 
 ### [Vox Populi][vox-populi-linux-guide]
@@ -160,10 +160,10 @@ Rev. 9 · Price one color copy, review a proof or identify one of 67 crowdfunded
 
 ## <a id="architecture-index-profile--upstream-build-repositories-26-repository-catalog"></a><a id="architecture-index--profile-repositories-25-repository-catalog"></a>About this directory
 
-Index 2.0.7 covers 26 public repositories, including 23 projects, the ISO builder fork, this profile and the index itself. [Check the scripts and 19 PDFs (854 pages)][checks].
+Index 2.0.9 covers 26 public repositories, including 23 projects, the ISO builder fork, this profile and the index itself. [Check the scripts and 19 PDFs (854 pages)][checks].
 
 **[Project index][site]** · [Site source][site-source] · [Styles][site-css] · [Social card][site-art] · [Site license (MIT)][site-license]\
-**[GitHub profile][profile]** · [Profile artwork](./hero-blueprint.svg) · [Profile license (MIT)](./LICENSE)
+**[Profile source][profile]** · [Profile artwork](./hero-blueprint.svg) · [Profile license (MIT)](./LICENSE)
 
 [bios-checks]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#interpret-the-linux-checks
 [bios-digest]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#verify-the-pdf
@@ -225,7 +225,6 @@ Index 2.0.7 covers 26 public repositories, including 23 projects, the ISO builde
 [mechanical-keyboards-and-accessories]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories
 [monitor]: https://github.com/ryanmusante/ry-dashboard/blob/7a587f9bfaa8bae7e7ea290dbb6868b5c093127b/ry-dashboard.bash
 [monitor-profile]: https://github.com/ryanmusante/ry-dashboard/blob/7a587f9bfaa8bae7e7ea290dbb6868b5c093127b/README.md#profile-baseline
-[old-installer]: https://github.com/ryanmusante/ry-install/blob/ec412a554184bbece3e4adf16749073985f8c1ca/ry-install.fish
 [pbtfans-blush-buying-guide]: https://github.com/ryanmusante/pbtfans-blush-buying-guide
 [pc-to-tv-game-streaming-1440p]: https://github.com/ryanmusante/pc-to-tv-game-streaming-1440p
 [print-pdf]: https://github.com/ryanmusante/print-plan-and-collectors-guide/blob/44745297dbb185f6bedc4222e86c47f544a0b2ec/Print_Plan_and_Collectors_Guide.pdf
@@ -265,7 +264,6 @@ Index 2.0.7 covers 26 public repositories, including 23 projects, the ISO builde
 [verify-changes]: https://github.com/ryanmusante/ry-verify/blob/b0182fec8079ea48c673cbf899b2df82d0ca8b38/CHANGELOG.md#73130---2026-12-30
 [verify-checks]: https://github.com/ryanmusante/ry-verify/blob/b0182fec8079ea48c673cbf899b2df82d0ca8b38/README.md#checks
 [verify-pdf]: https://github.com/ryanmusante/ry-verify/blob/b0182fec8079ea48c673cbf899b2df82d0ca8b38/README.pdf
-[verify-tag]: https://github.com/ryanmusante/ry-verify/blob/b179ac7684b4d2e9bcb17cbf57a0a9ba9d2a9359/ry-verify.fish
 [vox-check]: https://github.com/ryanmusante/vox-populi-linux-guide/blob/860dbb6c4640094beb96a0c09a3ad3802720590c/README.md#check-an-installation
 [vox-pdf]: https://github.com/ryanmusante/vox-populi-linux-guide/blob/860dbb6c4640094beb96a0c09a3ad3802720590c/vox-populi-linux.pdf
 [vox-populi-linux-guide]: https://github.com/ryanmusante/vox-populi-linux-guide
