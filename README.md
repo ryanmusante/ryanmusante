@@ -86,12 +86,12 @@ The fork mirrors the upstream revision `8881bd4b` that the GTR9 kit fetches.\
 
 ### [RT-BE92U audit][rt-be92u-ssh-audit]
 
-`1.9.1` · Start in the local Asuswrt interface. Preserve logs and stop on unexplained activity. Skip SSH unless C-01 and C-02 pass and LAN-only key access already works. Local checks cannot rule out compromise.\
+`1.10.0` · Start in the local Asuswrt interface in Wireless Router mode. Do not click **Apply** when inspecting hidden SSH fields. Preserve logs and stop on unexplained activity. Review IPv4 and IPv6 controls separately, and skip SSH unless C-01 and C-02 pass and LAN-only key access already works. Local checks cannot rule out compromise.\
 [Runbook (PDF)][router-pdf] · [SSH snapshot][router-ssh] · [Listener check][router-listeners] · [Verify runbook][router-digest]
 
 ### [RT-BE92U Wi-Fi][rt-be92u-wifi-expansion-report]
 
-`1.13.0` · Test Ethernet for a single workstation. For wider coverage, compare wired AiMesh, coax and wireless backhaul against a measured baseline.\
+`1.13.1` · Test Ethernet for a single workstation. For wider coverage, compare wired AiMesh, MoCA 2.5 coax (checking DOCSIS 3.1 passband overlap) and wireless backhaul against a measured baseline.\
 [Wi-Fi report (PDF)][wifi-pdf] · [18-model comparison][wifi-list] · [CachyOS tests][wifi-tests] · [Trial plan][wifi-trial]
 
 ## <a id="input"></a>04 · [Keyboards and input](https://ryanmusante.github.io/#keyboards-and-input)
@@ -103,7 +103,7 @@ Rev. 59 · Compare 32 keyboards, 143 accessories and three builds across 115 pag
 
 ### [PBTfans Blush][pbtfans-blush-buying-guide]
 
-Rev. 5 · Check the keycap map on page 2, then price an assembled ANSI Evo75 and Blush Base Kit in one shipment.\
+Rev. 6 · Check the keycap map on page 2, then confirm live stock and DDP versus DDU import terms before pricing an assembled ANSI Evo75 and Blush Base Kit in one shipment. See page 5 for the CachyOS WebHID `udev` rule and Evo75 VIA setup.\
 [Buying guide (PDF)][blush-pdf] · [Verify buying guide][blush-digest]
 
 ### [keychron-udev][keychron-udev]
@@ -149,7 +149,7 @@ Rev. 59 · Use licensed *Generals* and *Zero Hour* data. Before an update, close
 
 ### [Marshall Middleton II][reconnect-middleton-ii]
 
-`2.4.0` · Run `--list` and confirm the paired address. Set `MODE=a2dp` in the speaker configuration for Classic audio with the [stock ry-install profile][install-audio]. To use the default LE Audio mode, follow the [LC3 setup][middleton-switch] on page 3. An idle connection can pass `--status`. Use the checks on page 5 to confirm playback at low volume.\
+`2.7.0` · Run `--list` and confirm the paired address. Set `MODE=a2dp` in the speaker configuration for Classic audio with the [stock ry-install profile][install-audio]. To use the default LE Audio mode, follow the [LC3 setup][middleton-switch] on page 3. An idle connection can pass `--status`. Confirm playback at low volume on page 5, and repeat the install block when upgrading the login service.\
 [Playback guide (PDF)][middleton-guide] · [Fish script][middleton-script] · [Quick start][middleton-setup] · [Optional user service][middleton-service]
 
 ### [ry-crostini][ry-crostini]
@@ -176,7 +176,7 @@ Rev. 9 · Compare print quotes for a single color copy on pages 4–5. Identify 
 
 ## <a id="architecture-index-profile--upstream-build-repositories-26-repository-catalog"></a><a id="architecture-index--profile-repositories-25-repository-catalog"></a>About this directory
 
-**Index 2.4.0** · 1 January 2027 · [Version and file checks][checks]
+**Index 2.4.1** · 2 January 2027 · [Version and file checks][checks]
 
 The 25 projects, ISO builder fork, profile and index account for **[28 public repositories](https://github.com/ryanmusante?tab=repositories)**. The **20 PDFs** total **865 pages**, including the hardcover spread.
 
@@ -196,8 +196,8 @@ The 25 projects, ISO builder fork, profile and index account for **[28 public re
 [bios-digest]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#verify-the-pdf
 [bios-machine]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#match-the-machine-first
 [bios-pdf]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/GTR9Pro_BIOS_Settings.pdf
-[blush-digest]: https://github.com/ryanmusante/pbtfans-blush-buying-guide/blob/0c01394882d274a4855b70fd2567f83b91b4b6af/README.md#verify-the-download
-[blush-pdf]: https://github.com/ryanmusante/pbtfans-blush-buying-guide/blob/0c01394882d274a4855b70fd2567f83b91b4b6af/PBTfans_Blush_Buying_Guide.pdf
+[blush-digest]: https://github.com/ryanmusante/pbtfans-blush-buying-guide/blob/d3999cf935249ceddef86231c6131f2a49748038/README.md#verify-the-download
+[blush-pdf]: https://github.com/ryanmusante/pbtfans-blush-buying-guide/blob/d3999cf935249ceddef86231c6131f2a49748038/PBTfans_Blush_Buying_Guide.pdf
 [book-contents]: https://github.com/ryanmusante/cachyos-tuning-audit/blob/4263e973565ce90962847c1e404f76bf85b7d393/README.md#contents
 [book-cover]: https://github.com/ryanmusante/cachyos-tuning-audit/blob/4263e973565ce90962847c1e404f76bf85b7d393/CachyOS-Tuning-Audit_Hardcover.pdf
 [book-field]: https://github.com/ryanmusante/cachyos-tuning-audit/blob/4263e973565ce90962847c1e404f76bf85b7d393/README.md#field-addendum
@@ -254,11 +254,11 @@ The 25 projects, ISO builder fork, profile and index account for **[28 public re
 [log-script]: https://github.com/ryanmusante/gtr9-postboot-log-analysis/blob/4614cd0b17640bd4bc20885fe9a1c3cdb09b29bc/build_report.py
 [log-usage]: https://github.com/ryanmusante/gtr9-postboot-log-analysis/blob/4614cd0b17640bd4bc20885fe9a1c3cdb09b29bc/README.md#usage
 [mechanical-keyboards-and-accessories]: https://github.com/ryanmusante/mechanical-keyboards-and-accessories
-[middleton-guide]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/5619ee8cade584ee407d713e962776e10beca345/Marshall-Middleton-II-Bluetooth-LE-Audio-LC3-on-CachyOS.pdf
-[middleton-script]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/5619ee8cade584ee407d713e962776e10beca345/reconnect-middleton-ii.fish
-[middleton-service]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/5619ee8cade584ee407d713e962776e10beca345/README.md#install-at-login
-[middleton-setup]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/5619ee8cade584ee407d713e962776e10beca345/README.md#quick-start
-[middleton-switch]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/5619ee8cade584ee407d713e962776e10beca345/README.md#switching-from-classic-a2dp-to-le-audio-lc3
+[middleton-guide]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/771a378376618e98bd462c9386f7fa730a43c24d/Marshall-Middleton-II-Bluetooth-LE-Audio-LC3-on-CachyOS.pdf
+[middleton-script]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/771a378376618e98bd462c9386f7fa730a43c24d/reconnect-middleton-ii.fish
+[middleton-service]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/771a378376618e98bd462c9386f7fa730a43c24d/README.md#install-at-login
+[middleton-setup]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/771a378376618e98bd462c9386f7fa730a43c24d/README.md#quick-start
+[middleton-switch]: https://github.com/ryanmusante/reconnect-middleton-ii/blob/771a378376618e98bd462c9386f7fa730a43c24d/README.md#switching-from-classic-a2dp-to-le-audio-lc3
 [monitor]: https://github.com/ryanmusante/ry-dashboard/blob/c8fe69ede57f1917b5542f397663606e98398e0d/ry-dashboard.bash
 [monitor-profile]: https://github.com/ryanmusante/ry-dashboard/blob/c8fe69ede57f1917b5542f397663606e98398e0d/README.md#profile-baseline
 [pbtfans-blush-buying-guide]: https://github.com/ryanmusante/pbtfans-blush-buying-guide
@@ -275,10 +275,10 @@ The 25 projects, ISO builder fork, profile and index account for **[28 public re
 [retroarch-configs]: https://github.com/ryanmusante/retroarch-configs
 [rome-pdf]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/blob/9f9fd1483b9815048b7a1e53af1f4234be6ae267/Reading_and_Collecting_Horror_and_Rome_Rev18.pdf
 [rome-verify]: https://github.com/ryanmusante/reading-collecting-horror-rome-comics/blob/9f9fd1483b9815048b7a1e53af1f4234be6ae267/README.md#verification
-[router-digest]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/ab20794662c1c7d3428ef79d959a4224afcaeb88/README.md#verify-the-pdf
-[router-listeners]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/ab20794662c1c7d3428ef79d959a4224afcaeb88/README.md#optional-listener-check
-[router-pdf]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/ab20794662c1c7d3428ef79d959a4224afcaeb88/rt-be92u-ssh-audit.pdf
-[router-ssh]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/ab20794662c1c7d3428ef79d959a4224afcaeb88/README.md#optional-ssh-snapshot
+[router-digest]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/40bbe8552f6c431070111ed3a1f3359536440649/README.md#verify-the-pdf
+[router-listeners]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/40bbe8552f6c431070111ed3a1f3359536440649/README.md#optional-listener-check
+[router-pdf]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/40bbe8552f6c431070111ed3a1f3359536440649/rt-be92u-ssh-audit.pdf
+[router-ssh]: https://github.com/ryanmusante/rt-be92u-ssh-audit/blob/40bbe8552f6c431070111ed3a1f3359536440649/README.md#optional-ssh-snapshot
 [rt-be92u-ssh-audit]: https://github.com/ryanmusante/rt-be92u-ssh-audit
 [rt-be92u-wifi-expansion-report]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report
 [ry-benchmark]: https://github.com/ryanmusante/ry-benchmark
@@ -305,10 +305,10 @@ The 25 projects, ISO builder fork, profile and index account for **[28 public re
 [vox-check]: https://github.com/ryanmusante/vox-populi-linux-guide/blob/860dbb6c4640094beb96a0c09a3ad3802720590c/README.md#check-an-installation
 [vox-pdf]: https://github.com/ryanmusante/vox-populi-linux-guide/blob/860dbb6c4640094beb96a0c09a3ad3802720590c/vox-populi-linux.pdf
 [vox-populi-linux-guide]: https://github.com/ryanmusante/vox-populi-linux-guide
-[wifi-list]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/94e3bc50a7e3277210ec2558f855e7f279eb2f09/README.md#curated-18-router-multi-brand-benchmark
-[wifi-pdf]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/94e3bc50a7e3277210ec2558f855e7f279eb2f09/wifi-expansion-report-v1.13.pdf
-[wifi-tests]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/94e3bc50a7e3277210ec2558f855e7f279eb2f09/README.md#field-notes-for-cachyos
-[wifi-trial]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/94e3bc50a7e3277210ec2558f855e7f279eb2f09/README.md#run-a-reversible-trial
+[wifi-list]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/2a1d0239af5d63979e90b5443a974b63a99c6196/README.md#curated-18-router-multi-brand-benchmark
+[wifi-pdf]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/2a1d0239af5d63979e90b5443a974b63a99c6196/wifi-expansion-report-v1.13.1.pdf
+[wifi-tests]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/2a1d0239af5d63979e90b5443a974b63a99c6196/README.md#field-notes-for-cachyos
+[wifi-trial]: https://github.com/ryanmusante/rt-be92u-wifi-expansion-report/blob/2a1d0239af5d63979e90b5443a974b63a99c6196/README.md#run-a-reversible-trial
 [zero-hour-reforged-linux-guide]: https://github.com/ryanmusante/zero-hour-reforged-linux-guide
 [zh-pdf]: https://github.com/ryanmusante/zero-hour-reforged-linux-guide/blob/53afa5c4caeb7242db51e67f773543f0a70e6a1e/Zero_Hour_Reforged_Guide.pdf
 [zh-script]: https://github.com/ryanmusante/zero-hour-reforged-linux-guide/blob/53afa5c4caeb7242db51e67f773543f0a70e6a1e/profile-backup.fish
