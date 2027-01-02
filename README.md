@@ -8,11 +8,11 @@
 
 # <a id="ryan-musante--systems-engineering"></a>CachyOS tools and field guides
 
-CachyOS tools for the Beelink GTR9 Pro. [Audit an installation][ry-verify], [analyze a boot log][gtr9-postboot-log-analysis] or [compare frame times][ry-benchmark].
+CachyOS tools for the Beelink GTR9 Pro. [Audit an installation][ry-verify], [analyze a boot log][gtr9-postboot-log-analysis] or [benchmark a change][ry-benchmark].
 
 **25 projects** ·&nbsp;[Workstation](#workstation) ·&nbsp;[Builds](#builds) ·&nbsp;[Networking](#networking) ·&nbsp;[Keyboards](#input) ·&nbsp;[Games&nbsp;and&nbsp;devices](#games) ·&nbsp;[Reading](#reading)
 
-Project titles open live repositories. Scripts and PDFs link to the reviewed commits. [Check a download][checks].
+Project titles open live repositories. Scripts and PDFs link to the reviewed commits. [Check versions][checks].
 
 ## <a id="01--workstation--02--reference-builds-73120-baseline"></a><a id="01--workstation--02--reference-builds-73120-lockstep-suite"></a><a id="core-workstation--audit-suite"></a><a id="01--workstation--02--builds-and-reference-guides-73120-lockstep-suite"></a><a id="workstation"></a>01 · [CachyOS on the GTR9 Pro](https://ryanmusante.github.io/#cachyos-on-the-gtr9-pro)
 
@@ -50,8 +50,10 @@ The silent `--check` tests a subset. Read `$status` immediately in Fish. `0` mea
 
 ### [ry-benchmark][ry-benchmark]
 
-`1.03` · Compare paired MangoHud captures with Python 3.12 or later. In the synthetic demo, every run averages 59.9 fps. The 99th-percentile frame time improves by a median of 2.50 ms, but each run still has three 48 ms stalls.\
-[Python script][benchmark-script] · [Run the demo][benchmark-demo] · [Compare captures][benchmark-captures]
+`2.0` · Measure CPU throughput, memory bandwidth, storage, graphics and scheduling latency on Linux. Run [local tests or installed Phoronix profiles][benchmark-workloads]. Keep the [project files][benchmark-files] together and use Python 3.12 or later.
+
+In the [CPU study][benchmark-chart], giving two DEFLATE workers access to two logical CPUs instead of one increased throughput by a median 92.69% across six pairs. The [24 runs][benchmark-data] came from a Debian container on an Intel Xeon. [Replay the study][benchmark-start] or [plan a comparison][benchmark-pairs].\
+[GTR9 Pro monitoring][benchmark-gtr9] · [MangoHud frame times][benchmark-frames] · [Offline tests][benchmark-tests]
 
 ## <a id="builds"></a>02 · [Builds and reference guides](https://ryanmusante.github.io/#builds-and-reference-guides)
 
@@ -62,7 +64,7 @@ The silent `--check` tests a subset. Read `$status` immediately in Fish. `0` mea
 
 ### [CachyOS tuning][cachyos-tuning-audit]
 
-`7.313.0+rev.25` · The 208-page book covers the 7.313.0 scripts, analyzer 7.43.0 and UEFI guide 1.14.6. Start with 14 cases on page 7 or the [52 proposed tests][book-field]. For boot problems, see pages 189 and 208. Use the [interior checksum][book-verify] to identify the corrected copy.\
+`7.313.0+rev.25` · The 208-page book covers the 7.313.0 scripts, analyzer 7.43.0 and UEFI guide 1.14.6. Start with 14 cases on page 7 or the [52 proposed tests][book-field]. For boot problems, see pages 189 and 208. [Identify the corrected interior][book-verify] before printing.\
 [Book (PDF)][book-pdf] · [Cover 16 (PDF)][book-cover] · [Contents][book-contents] · [Print setup][book-print] · [Revision notes][book-release]
 
 ### [GTR9 live ISO][cachyos-gtr9-iso]
@@ -142,7 +144,7 @@ Rev. 23 · Test 1440p SDR at 60 fps from CachyOS to Apple TV 4K with a 40 Mbit/s
 
 ### [Zero Hour Reforged][zero-hour-reforged-linux-guide]
 
-Rev. 59 · Use licensed *Generals* and *Zero Hour* data. Before an update, close the game and back up the entire profile. Keep `profile.tar.gz` and `SHA256SUMS` together outside the build tree. For v6.0.1, see page 20 for standalone downloads or pages 3 and 16 for source builds. Multiplayer requires matching versions.\
+Rev. 59 · Use licensed *Generals* and *Zero Hour* data. Before an update, close the game and back up the entire profile. Keep the complete backup outside the build tree. For v6.0.1, see page 20 for standalone downloads or pages 3 and 16 for source builds. Multiplayer requires matching versions.\
 [Game guide (PDF)][zh-pdf] · [Backup script][zh-script]
 
 ### [Marshall Middleton II][reconnect-middleton-ii]
@@ -174,16 +176,22 @@ Rev. 9 · Compare print quotes for a single color copy on pages 4–5. Identify 
 
 ## <a id="architecture-index-profile--upstream-build-repositories-26-repository-catalog"></a><a id="architecture-index--profile-repositories-25-repository-catalog"></a>About this directory
 
-**Index 2.3.0** · 1 January 2027 · [Checksums for all 20 PDFs][checks]
+**Index 2.4.0** · 1 January 2027 · [Version and file checks][checks]
 
-The 25 projects, ISO builder fork, profile and index account for **[28 public repositories](https://github.com/ryanmusante?tab=repositories)**. The guides total **865 pages**, including the hardcover spread.
+The 25 projects, ISO builder fork, profile and index account for **[28 public repositories](https://github.com/ryanmusante?tab=repositories)**. The **20 PDFs** total **865 pages**, including the hardcover spread.
 
 **[Project index][site]** · [Site source][site-source] · [Styles][site-css] · [Social card][site-art] · [Site license (MIT)][site-license]\
 **[Profile source][profile]** · [Profile artwork](./hero-blueprint.svg) · [Profile license (MIT)](./LICENSE)
 
-[benchmark-captures]: https://github.com/ryanmusante/ry-benchmark/blob/5238ddf22986dce221819a5bef66f22b39a46693/README.md#compare-your-own-captures
-[benchmark-demo]: https://github.com/ryanmusante/ry-benchmark/blob/5238ddf22986dce221819a5bef66f22b39a46693/README.md#quick-start
-[benchmark-script]: https://github.com/ryanmusante/ry-benchmark/blob/5238ddf22986dce221819a5bef66f22b39a46693/ry-benchmark.py
+[benchmark-chart]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/paired-cpu.svg
+[benchmark-data]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/example.json
+[benchmark-files]: https://github.com/ryanmusante/ry-benchmark/tree/3fc1fca100d199cc5e66eb76e393c20169d1f0b4
+[benchmark-frames]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/README.md#check-frame-times
+[benchmark-gtr9]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/README.md#check-the-gtr9-pro
+[benchmark-pairs]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/README.md#test-one-change
+[benchmark-start]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/README.md#quick-start
+[benchmark-tests]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/README.md#verify-the-application
+[benchmark-workloads]: https://github.com/ryanmusante/ry-benchmark/blob/3fc1fca100d199cc5e66eb76e393c20169d1f0b4/README.md#choose-a-workload
 [bios-checks]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#interpret-the-linux-checks
 [bios-digest]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#verify-the-pdf
 [bios-machine]: https://github.com/ryanmusante/gtr9-pro-bios-reference/blob/d642e574ad9566a2d6db4fa83c08df953d00d92c/README.md#match-the-machine-first
