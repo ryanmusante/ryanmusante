@@ -1,17 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="en-US" role="img" aria-labelledby="title desc" viewBox="0 0 1200 360" width="1200" height="360" color-interpolation="sRGB" color-interpolation-filters="sRGB" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
   <title id="title">Ryan Musante · Systems Engineering</title>
-  <desc id="desc">An illustrated multi-chiplet workstation processor with copper and cyan circuit traces beside Ryan Musante’s name. The wide layout includes the caption “CachyOS / GTR9 Pro”. Project index at ryanmusante.github.io.</desc>
+  <desc id="desc">Ryan Musante, Systems Engineering. A workstation processor with copper and cyan circuit traces. The wide layout also shows CachyOS / GTR9 Pro and the project address, ryanmusante.github.io.</desc>
   <defs>
     <style>
       :root {max-width:100%;height:auto;color-scheme:dark}
       text {font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif}
       .mono {font-family:"DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace}
+      @media (min-width:651px) and (max-width:850px) {
+        .mono {font-size:22px;letter-spacing:1.45px}
+      }
       @media (max-width:650px) {
         .fine, .grid-layer {display:none}
-        .name {transform:translate(-26px,-30px) scale(1.18)}
-        .role {transform:translate(-28.5px,-46px) scale(1.22)}
+        .name {transform:translate(-23px,-29px) scale(1.17)}
+        .role {transform:translate(-32px,-52px) scale(1.265)}
         .photo {transform:translate(107px,0)}
         .shadow {transform:translate(115px,0)}
+      }
+      @media (max-width:380px) {
+        .role {transform:translate(-36px,-65px) scale(1.34)}
+        .photo {transform:translate(136px,0)}
       }
     </style>
     <linearGradient id="shade" color-interpolation="sRGB">
