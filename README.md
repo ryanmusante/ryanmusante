@@ -8,7 +8,7 @@
 
 # <a id="ryan-musante--systems-engineering"></a>CachyOS tools and field guides
 
-I build CachyOS tools for the Beelink GTR9 Pro. [Audit an installation][ry-verify], [analyze a boot log][gtr9-postboot-log-analysis] or [compare frame times][ry-benchmark].
+CachyOS tools for the Beelink GTR9 Pro. [Audit an installation][ry-verify], [analyze a boot log][gtr9-postboot-log-analysis] or [compare frame times][ry-benchmark].
 
 **25 projects** ·&nbsp;[Workstation](#workstation) ·&nbsp;[Builds](#builds) ·&nbsp;[Networking](#networking) ·&nbsp;[Keyboards](#input) ·&nbsp;[Games&nbsp;and&nbsp;devices](#games) ·&nbsp;[Reading](#reading)
 
